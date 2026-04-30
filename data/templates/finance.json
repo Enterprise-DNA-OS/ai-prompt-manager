@@ -1,0 +1,165 @@
+{
+  "category": "Finance",
+  "templates": [
+    {
+      "title": "Financial Forecast Model",
+      "content": "Create a financial forecast for [COMPANY/PROJECT]. Period: [DURATION]. Assumptions: [KEY_ASSUMPTIONS]. Include: revenue, expenses, cash flow, and profitability. Historical data: [YEARS].",
+      "description": "Build financial projections",
+      "tags": ["finance", "forecasting", "budgeting"],
+      "is_featured": true,
+      "difficulty_level": "intermediate"
+    },
+    {
+      "title": "Budget Allocation Framework",
+      "content": "Create a budget allocation framework for [ORGANIZATION/PROJECT]. Total budget: [AMOUNT]. Categories: [LIST]. Include: allocation percentages, justification, and variance tolerance.",
+      "description": "Allocate budgets strategically",
+      "tags": ["budgeting", "finance", "planning"],
+      "is_featured": false,
+      "difficulty_level": "intermediate"
+    },
+    {
+      "title": "ROI Calculation Model",
+      "content": "Create an ROI model for [INVESTMENT/PROJECT]. Investment: [AMOUNT]. Timeline: [DURATION]. Expected returns: [DETAILS]. Include: payback period, NPV, IRR analysis.",
+      "description": "Calculate investment returns",
+      "tags": ["roi", "finance", "investment"],
+      "is_featured": false,
+      "difficulty_level": "intermediate"
+    },
+    {
+      "title": "Pricing Model Builder",
+      "content": "Create a pricing model for [PRODUCT/SERVICE]. Include: cost structure, margin targets, competitive positioning, volume assumptions. Product: [DESCRIPTION]. Target market: [SEGMENT].",
+      "description": "Develop product pricing",
+      "tags": ["pricing", "finance", "product"],
+      "is_featured": false,
+      "difficulty_level": "intermediate"
+    },
+    {
+      "title": "Cash Flow Projection",
+      "content": "Create a cash flow projection for [BUSINESS]. Periods: [NUMBER] months/quarters. Inflows: [SOURCES]. Outflows: [EXPENSES]. Include: timing, seasonality, reserves.",
+      "description": "Forecast cash position",
+      "tags": ["cash-flow", "finance", "planning"],
+      "is_featured": false,
+      "difficulty_level": "intermediate"
+    },
+    {
+      "title": "Break-Even Analysis",
+      "content": "Conduct a break-even analysis for [PRODUCT/PROJECT]. Fixed costs: [AMOUNT]. Variable costs: [PERCENTAGE]. Price: [AMOUNT]. Unit sales goal: [NUMBER].",
+      "description": "Find profitability thresholds",
+      "tags": ["break-even", "finance", "analysis"],
+      "is_featured": false,
+      "difficulty_level": "beginner"
+    },
+    {
+      "title": "Capital Expenditure Plan",
+      "content": "Create a CapEx plan for [ORGANIZATION]. Projects: [NUMBER]. Total investment: [AMOUNT]. Timeline: [DURATION]. Include: project details, ROI, and prioritization.",
+      "description": "Plan capital investments",
+      "tags": ["capex", "finance", "planning"],
+      "is_featured": false,
+      "difficulty_level": "intermediate"
+    },
+    {
+      "title": "Expense Category Framework",
+      "content": "Create an expense categorization framework for [ORGANIZATION]. Categories: [LIST]. Approval limits: [LEVELS]. Reporting: [FREQUENCY]. Team size: [SIZE].",
+      "description": "Organize expense management",
+      "tags": ["expenses", "finance", "accounting"],
+      "is_featured": false,
+      "difficulty_level": "beginner"
+    },
+    {
+      "title": "Loan Amortization Schedule",
+      "content": "Create a loan amortization schedule for [LOAN_TYPE]. Loan amount: [AMOUNT]. Term: [LENGTH]. Interest rate: [PERCENTAGE]%. Payment frequency: [FREQUENCY].",
+      "description": "Track loan payments",
+      "tags": ["loans", "finance", "accounting"],
+      "is_featured": false,
+      "difficulty_level": "beginner"
+    },
+    {
+      "title": "Financial Dashboard Template",
+      "content": "Create a financial dashboard showing: revenue, expenses, margins, cash position, metrics. Update frequency: [FREQUENCY]. Users: [AUDIENCE]. Tools: [TOOLS].",
+      "description": "Monitor financial metrics",
+      "tags": ["finance", "dashboard", "reporting"],
+      "is_featured": false,
+      "difficulty_level": "intermediate"
+    },
+    {
+      "title": "Variance Analysis Framework",
+      "content": "Create a variance analysis for [BUDGET/FORECAST]. Compare: actual vs. budget. Analyze: favorable/unfavorable variances. Variance threshold: [PERCENTAGE]%. Period: [TIMEFRAME].",
+      "description": "Analyze budget variances",
+      "tags": ["variance-analysis", "finance", "analytics"],
+      "is_featured": false,
+      "difficulty_level": "intermediate"
+    },
+    {
+      "title": "Financial Health Metrics",
+      "content": "Define financial health metrics for [COMPANY]. Metrics: liquidity, profitability, efficiency, solvency. Include: calculation methods, benchmarks, and targets. Industry: [INDUSTRY].",
+      "description": "Assess financial health",
+      "tags": ["financial-analysis", "metrics", "finance"],
+      "is_featured": false,
+      "difficulty_level": "intermediate"
+    },
+    {
+      "title": "Scenario Financial Modeling",
+      "content": "Create scenario financial models (base, optimistic, pessimistic) for [BUSINESS]. Timeline: [DURATION]. Variables: [LIST]. Base assumptions: [DETAILS].",
+      "description": "Model financial scenarios",
+      "tags": ["scenario-planning", "finance", "modeling"],
+      "is_featured": false,
+      "difficulty_level": "advanced"
+    },
+    {
+      "title": "Cost Reduction Framework",
+      "content": "Create a cost reduction framework for [ORGANIZATION]. Target reduction: [PERCENTAGE]%. Timeline: [DURATION]. Areas: [LIST]. Expected savings: [AMOUNT].",
+      "description": "Identify cost savings",
+      "tags": ["cost-reduction", "efficiency", "finance"],
+      "is_featured": false,
+      "difficulty_level": "intermediate"
+    },
+    {
+      "title": "Profitability Analysis",
+      "content": "Conduct a profitability analysis for [PRODUCT_LINE/CUSTOMER_SEGMENT]. Revenue: [AMOUNT]. Costs: [DETAILS]. Include: contribution margin, profitability rank.",
+      "description": "Analyze profit drivers",
+      "tags": ["profitability", "finance", "analytics"],
+      "is_featured": false,
+      "difficulty_level": "intermediate"
+    },
+    {
+      "title": "Financial Planning & Analysis",
+      "content": "Create an FP&A framework for [COMPANY]. Includes: planning cycle, forecasting, reporting, analytics. Update frequency: [FREQUENCY]. Team size: [SIZE].",
+      "description": "Establish FP&A process",
+      "tags": ["fp&a", "finance", "planning"],
+      "is_featured": false,
+      "difficulty_level": "advanced"
+    },
+    {
+      "title": "Debt Management Strategy",
+      "content": "Create a debt management strategy for [ORGANIZATION]. Current debt: [AMOUNT]. Interest rate: [PERCENTAGE]%. Repayment plan: [STRATEGY]. Refinancing options: [OPTIONS].",
+      "description": "Manage debt portfolio",
+      "tags": ["debt-management", "finance", "strategy"],
+      "is_featured": false,
+      "difficulty_level": "intermediate"
+    },
+    {
+      "title": "Investment Decision Framework",
+      "content": "Create an investment decision framework for [COMPANY]. Criteria: [LIST]. Investment types: [TYPES]. Approval process: [AUTHORITY]. Budget: [AMOUNT].",
+      "description": "Evaluate investment opportunities",
+      "tags": ["investment-analysis", "finance", "decision-making"],
+      "is_featured": false,
+      "difficulty_level": "intermediate"
+    },
+    {
+      "title": "Tax Planning Strategy",
+      "content": "Create a tax planning strategy for [ENTITY_TYPE]. Tax bracket: [BRACKET]. Income sources: [LIST]. Include: deductions, credits, and optimization opportunities.",
+      "description": "Optimize tax position",
+      "tags": ["tax-planning", "finance", "strategy"],
+      "is_featured": false,
+      "difficulty_level": "advanced"
+    },
+    {
+      "title": "Financial Risk Assessment",
+      "content": "Create a financial risk assessment for [COMPANY]. Risks: [LIST]. Probability: [LEVEL]. Impact: [LEVEL]. Mitigation: [STRATEGIES].",
+      "description": "Identify financial risks",
+      "tags": ["risk-assessment", "finance", "compliance"],
+      "is_featured": false,
+      "difficulty_level": "advanced"
+    }
+  ]
+}

@@ -1,0 +1,165 @@
+{
+  "category": "HR & Recruitment",
+  "templates": [
+    {
+      "title": "Job Description Creator",
+      "content": "Create a job description for [POSITION]. Reports to: [MANAGER]. Key responsibilities: [LIST]. Required skills: [LIST]. Salary range: [RANGE]. Location: [LOCATION].",
+      "description": "Write effective job descriptions",
+      "tags": ["recruitment", "hr", "job-descriptions"],
+      "is_featured": true,
+      "difficulty_level": "beginner"
+    },
+    {
+      "title": "Recruitment Process Plan",
+      "content": "Create a recruitment plan for [ROLE]. Timeline: [DURATION]. Channels: [SOURCES]. Ideal candidates: [PROFILE]. Budget: [AMOUNT]. Target: [NUMBER] hires.",
+      "description": "Plan hiring processes",
+      "tags": ["recruitment", "hr", "planning"],
+      "is_featured": false,
+      "difficulty_level": "intermediate"
+    },
+    {
+      "title": "Interview Question Bank",
+      "content": "Create interview questions for [ROLE]. Question types: behavioral, technical, culture-fit. Number of questions: [COUNT]. Topics: [TOPICS].",
+      "description": "Develop standardized interview questions",
+      "tags": ["recruitment", "interviews", "assessment"],
+      "is_featured": false,
+      "difficulty_level": "beginner"
+    },
+    {
+      "title": "Onboarding Program",
+      "content": "Create an onboarding program for [ROLE/DEPARTMENT]. Duration: [LENGTH]. Includes: orientation, training, mentoring, milestones. Team size: [SIZE].",
+      "description": "Design employee onboarding",
+      "tags": ["onboarding", "hr", "training"],
+      "is_featured": false,
+      "difficulty_level": "intermediate"
+    },
+    {
+      "title": "Performance Review Template",
+      "content": "Create a performance review template for [ROLE]. Dimensions: [LIST]. Rating scale: [SCALE]. Review period: [FREQUENCY]. Sections: feedback, development, goals.",
+      "description": "Conduct performance reviews",
+      "tags": ["performance-management", "hr", "feedback"],
+      "is_featured": false,
+      "difficulty_level": "beginner"
+    },
+    {
+      "title": "Compensation Analysis",
+      "content": "Conduct a compensation analysis for [ROLE]. Market rate: [RANGE]. Company positioning: [POSITION]. Include: benefits, equity, perks. Location: [LOCATIONS].",
+      "description": "Benchmark compensation",
+      "tags": ["compensation", "hr", "analytics"],
+      "is_featured": false,
+      "difficulty_level": "intermediate"
+    },
+    {
+      "title": "Organizational Structure Design",
+      "content": "Design an organizational structure for [COMPANY/DEPARTMENT]. Team size: [SIZE]. Reporting structure: [TYPE]. Spans of control: [RANGE]. Growth plan: [TIMELINE].",
+      "description": "Plan organizational design",
+      "tags": ["org-design", "hr", "structure"],
+      "is_featured": false,
+      "difficulty_level": "advanced"
+    },
+    {
+      "title": "Employee Handbook Template",
+      "content": "Create an employee handbook for [COMPANY]. Sections: [LIST]. Company size: [SIZE]. Policies covered: [AREAS]. Format: [TYPE].",
+      "description": "Document HR policies",
+      "tags": ["hr-policies", "documentation", "compliance"],
+      "is_featured": false,
+      "difficulty_level": "intermediate"
+    },
+    {
+      "title": "Training & Development Plan",
+      "content": "Create a training plan for [EMPLOYEE/TEAM]. Skills to develop: [LIST]. Duration: [LENGTH]. Delivery methods: [METHODS]. Budget: [AMOUNT].",
+      "description": "Design employee development",
+      "tags": ["training", "development", "hr"],
+      "is_featured": false,
+      "difficulty_level": "intermediate"
+    },
+    {
+      "title": "Succession Planning Framework",
+      "content": "Create a succession plan for [ROLE/DEPARTMENT]. Current leader: [NAME]. Successors: [CANDIDATES]. Development plan: [DETAILS]. Timeline: [DURATION].",
+      "description": "Plan leadership succession",
+      "tags": ["succession-planning", "leadership", "hr"],
+      "is_featured": false,
+      "difficulty_level": "advanced"
+    },
+    {
+      "title": "Exit Interview Template",
+      "content": "Create an exit interview template for [DEPARTING_EMPLOYEE]. Questions: [TOPICS]. Goal: feedback on employment experience. Recording method: [METHOD].",
+      "description": "Conduct exit interviews",
+      "tags": ["exit-interviews", "hr", "feedback"],
+      "is_featured": false,
+      "difficulty_level": "beginner"
+    },
+    {
+      "title": "Retention Strategy",
+      "content": "Create a retention strategy to reduce [CURRENT_TURNOVER]% turnover to [TARGET_TURNOVER]%. Focus areas: [LIST]. Timeline: [DURATION]. Budget: [AMOUNT].",
+      "description": "Reduce employee turnover",
+      "tags": ["retention", "hr", "strategy"],
+      "is_featured": false,
+      "difficulty_level": "advanced"
+    },
+    {
+      "title": "Company Culture Framework",
+      "content": "Define company culture for [ORGANIZATION]. Values: [LIST]. Behaviors: [EXAMPLES]. Culture assessment: [FREQUENCY]. Size: [EMPLOYEES].",
+      "description": "Establish organizational culture",
+      "tags": ["culture", "hr", "strategy"],
+      "is_featured": false,
+      "difficulty_level": "advanced"
+    },
+    {
+      "title": "Diversity & Inclusion Plan",
+      "content": "Create a D&I plan for [ORGANIZATION]. Goals: [TARGETS]. Timeline: [DURATION]. Focus areas: [AREAS]. Budget: [AMOUNT].",
+      "description": "Build diverse, inclusive teams",
+      "tags": ["diversity", "inclusion", "hr"],
+      "is_featured": false,
+      "difficulty_level": "advanced"
+    },
+    {
+      "title": "Team Building Activity Plan",
+      "content": "Plan team building activities for [TEAM]. Team size: [SIZE]. Goals: [OBJECTIVES]. Frequency: [FREQUENCY]. Budget: [AMOUNT].",
+      "description": "Strengthen team cohesion",
+      "tags": ["team-building", "engagement", "hr"],
+      "is_featured": false,
+      "difficulty_level": "beginner"
+    },
+    {
+      "title": "Compensation Equity Audit",
+      "content": "Conduct a compensation equity audit for [ORGANIZATION]. Employees: [NUMBER]. Compare by: [DIMENSIONS]. Gap analysis: [APPROACH]. Timeline: [DURATION].",
+      "description": "Assess compensation fairness",
+      "tags": ["compensation", "equity", "hr"],
+      "is_featured": false,
+      "difficulty_level": "advanced"
+    },
+    {
+      "title": "Conflict Resolution Process",
+      "content": "Create a conflict resolution process for [ORGANIZATION]. Stages: investigation, mediation, resolution. Types of conflicts: [EXAMPLES]. Authority levels: [LEVELS].",
+      "description": "Handle workplace conflicts",
+      "tags": ["conflict-resolution", "hr", "management"],
+      "is_featured": false,
+      "difficulty_level": "intermediate"
+    },
+    {
+      "title": "Benefits Program Design",
+      "content": "Design a benefits program for [COMPANY]. Employees: [NUMBER]. Includes: health, retirement, time-off. Budget: [PERCENTAGE_OF_SALARY]%. Company stage: [STAGE].",
+      "description": "Create competitive benefits",
+      "tags": ["benefits", "compensation", "hr"],
+      "is_featured": false,
+      "difficulty_level": "intermediate"
+    },
+    {
+      "title": "Manager Training Curriculum",
+      "content": "Create a manager training program for [ORGANIZATION]. Topics: [LIST]. Modules: [NUMBER]. Duration: [LENGTH]. Manager count: [SIZE].",
+      "description": "Develop management skills",
+      "tags": ["management-training", "development", "hr"],
+      "is_featured": false,
+      "difficulty_level": "intermediate"
+    },
+    {
+      "title": "Employee Engagement Survey",
+      "content": "Design an employee engagement survey for [ORGANIZATION]. Dimensions: [AREAS]. Question count: [NUMBER]. Scale: [TYPE]. Frequency: [FREQUENCY].",
+      "description": "Measure employee engagement",
+      "tags": ["engagement", "survey", "hr"],
+      "is_featured": false,
+      "difficulty_level": "beginner"
+    }
+  ]
+}

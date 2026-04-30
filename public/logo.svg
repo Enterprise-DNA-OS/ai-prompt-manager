@@ -1,0 +1,23 @@
+<svg width="200" height="80" viewBox="0 0 200 80" xmlns="http://www.w3.org/2000/svg">
+  <!-- Define Poppins font -->
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@700&display=swap');
+    </style>
+  </defs>
+  
+  <!-- "Prompt" in Brand Blue -->
+  <text x="10" y="55" font-family="Poppins, sans-serif" font-size="48" font-weight="700" fill="#6654f5">
+    Prompt
+  </text>
+  
+  <!-- "Array" in Brand Orange -->
+  <text x="110" y="55" font-family="Poppins, sans-serif" font-size="48" font-weight="700" fill="#FF7F00">
+    Array
+  </text>
+  
+  <!-- Subtitle: "BY ENTERPRISE DNA" -->
+  <text x="10" y="72" font-family="Poppins, sans-serif" font-size="10" font-weight="600" fill="#999999" letter-spacing="2">
+    BY ENTERPRISE DNA
+  </text>
+</svg>

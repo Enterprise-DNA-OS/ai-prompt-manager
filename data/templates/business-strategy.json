@@ -1,0 +1,165 @@
+{
+  "category": "Business Strategy",
+  "templates": [
+    {
+      "title": "SWOT Analysis Generator",
+      "content": "Create a comprehensive SWOT analysis for [COMPANY/PRODUCT]. Industry: [INDUSTRY]. Market: [MARKET]. Include for each section: specific examples, market data, competitor comparison, and strategic implications.",
+      "description": "Generate strategic SWOT analyses with examples",
+      "tags": ["strategy", "analysis", "planning"],
+      "is_featured": true,
+      "difficulty_level": "intermediate"
+    },
+    {
+      "title": "Business Model Canvas",
+      "content": "Create a Business Model Canvas for [BUSINESS/IDEA]. Fill in all 9 sections: Customer Segments, Value Propositions, Channels, Customer Relationships, Revenue Streams, Key Resources, Key Activities, Key Partnerships, Cost Structure. Include strategic notes.",
+      "description": "Design business models systematically",
+      "tags": ["strategy", "business-planning", "innovation"],
+      "is_featured": false,
+      "difficulty_level": "intermediate"
+    },
+    {
+      "title": "Market Research Brief",
+      "content": "Create a market research brief for [PRODUCT/SERVICE] in [MARKET]. Include: market size and growth, customer segments, competitor analysis, market trends, pricing analysis, and go-to-market recommendations. Include data sources.",
+      "description": "Conduct comprehensive market analysis",
+      "tags": ["market-research", "analysis", "strategy"],
+      "is_featured": false,
+      "difficulty_level": "intermediate"
+    },
+    {
+      "title": "Competitive Analysis Framework",
+      "content": "Create a competitive analysis for [COMPANY] vs. [COMPETITORS]. Compare: product features, pricing, marketing, customer service, market positioning, strengths/weaknesses. Format as comparison matrix with strategic insights.",
+      "description": "Analyze competitive landscape thoroughly",
+      "tags": ["competition", "analysis", "strategy"],
+      "is_featured": false,
+      "difficulty_level": "intermediate"
+    },
+    {
+      "title": "Strategic Planning Template",
+      "content": "Create a strategic plan for [COMPANY/DEPARTMENT] for [TIME_PERIOD]. Include: vision/mission, objectives, key initiatives, resource allocation, timeline, success metrics, and risk mitigation. Stakeholders: [STAKEHOLDERS].",
+      "description": "Develop comprehensive strategic plans",
+      "tags": ["planning", "strategy", "management"],
+      "is_featured": false,
+      "difficulty_level": "advanced"
+    },
+    {
+      "title": "Value Proposition Designer",
+      "content": "Design a value proposition for [PRODUCT/SERVICE]. For target segment [CUSTOMER_SEGMENT]: describe problem solved, unique benefits, competitive advantage, and differentiators. Include supporting evidence and messaging.",
+      "description": "Craft compelling value propositions",
+      "tags": ["strategy", "marketing", "product"],
+      "is_featured": false,
+      "difficulty_level": "intermediate"
+    },
+    {
+      "title": "Growth Strategy Framework",
+      "content": "Create a growth strategy for [BUSINESS] to achieve [GOAL] by [TIMEFRAME]. Analyze: market opportunities, product expansion, partnership potential, technology leverage, and operational scaling. Include metrics and milestones.",
+      "description": "Plan business growth strategies",
+      "tags": ["growth", "strategy", "business"],
+      "is_featured": false,
+      "difficulty_level": "advanced"
+    },
+    {
+      "title": "Risk Assessment Matrix",
+      "content": "Create a risk assessment matrix for [BUSINESS/PROJECT]. Identify [NUMBER] potential risks in categories: operational, financial, market, and strategic. For each: impact assessment, probability, mitigation strategy, and contingency plan.",
+      "description": "Identify and mitigate business risks",
+      "tags": ["risk", "planning", "management"],
+      "is_featured": false,
+      "difficulty_level": "intermediate"
+    },
+    {
+      "title": "Customer Persona Builder",
+      "content": "Create detailed customer personas for [BUSINESS]. For each persona include: demographics, psychographics, goals, pain points, buying behavior, objections, and how product/service solves their problems. Base on: [DATA_SOURCE].",
+      "description": "Develop detailed customer personas",
+      "tags": ["marketing", "research", "customers"],
+      "is_featured": false,
+      "difficulty_level": "beginner"
+    },
+    {
+      "title": "Pricing Strategy Designer",
+      "content": "Design a pricing strategy for [PRODUCT/SERVICE]. Consider: cost structure, competitor pricing, value proposition, target market, price elasticity, and willingness to pay. Include: pricing models, tiers, and justification.",
+      "description": "Create data-backed pricing strategies",
+      "tags": ["pricing", "strategy", "business"],
+      "is_featured": false,
+      "difficulty_level": "intermediate"
+    },
+    {
+      "title": "Go-to-Market Plan",
+      "content": "Create a go-to-market plan for [PRODUCT] launching in [MARKET]. Include: target customers, positioning, channels, promotional strategy, launch timeline, budget allocation, and success metrics.",
+      "description": "Plan product launches systematically",
+      "tags": ["product-launch", "marketing", "strategy"],
+      "is_featured": false,
+      "difficulty_level": "advanced"
+    },
+    {
+      "title": "Partnership Strategy Template",
+      "content": "Create a partnership strategy for [COMPANY] seeking partners in [AREA]. Define: partnership objectives, ideal partner profile, mutual value, collaboration model, success metrics, and partnership terms to negotiate.",
+      "description": "Structure strategic partnerships",
+      "tags": ["partnerships", "strategy", "business"],
+      "is_featured": false,
+      "difficulty_level": "intermediate"
+    },
+    {
+      "title": "Digital Transformation Roadmap",
+      "content": "Create a digital transformation roadmap for [ORGANIZATION]. Include: current state assessment, vision, technology priorities, implementation phases, change management, budget, timeline, and success metrics.",
+      "description": "Plan digital transformation initiatives",
+      "tags": ["digital-transformation", "strategy", "technology"],
+      "is_featured": false,
+      "difficulty_level": "advanced"
+    },
+    {
+      "title": "Scenario Planning Framework",
+      "content": "Create scenario plans for [BUSINESS] considering [NUMBER] scenarios: [SCENARIO_1], [SCENARIO_2], [SCENARIO_3]. For each: assumptions, impacts, strategic responses, and resource requirements.",
+      "description": "Prepare for multiple future scenarios",
+      "tags": ["planning", "strategy", "risk"],
+      "is_featured": false,
+      "difficulty_level": "advanced"
+    },
+    {
+      "title": "Market Entry Strategy",
+      "content": "Design a market entry strategy for [COMPANY] entering [NEW_MARKET]. Consider: regulatory requirements, cultural factors, competition, local partnerships, pricing adaptation, and phased rollout approach.",
+      "description": "Plan market expansion carefully",
+      "tags": ["expansion", "strategy", "international"],
+      "is_featured": false,
+      "difficulty_level": "advanced"
+    },
+    {
+      "title": "Stakeholder Analysis",
+      "content": "Create a stakeholder analysis for [PROJECT/INITIATIVE]. Map stakeholders by: interest level, influence, expectations. For each: engagement strategy, communication plan, and impact mitigation if opposition occurs.",
+      "description": "Manage stakeholder relationships",
+      "tags": ["stakeholders", "management", "communication"],
+      "is_featured": false,
+      "difficulty_level": "intermediate"
+    },
+    {
+      "title": "Business Case Builder",
+      "content": "Build a business case for [PROJECT/INITIATIVE]. Include: executive summary, problem statement, proposed solution, costs/benefits analysis, ROI calculation, risks, and implementation timeline. Justify investment needed: [INVESTMENT_AMOUNT].",
+      "description": "Make data-backed investment cases",
+      "tags": ["business-case", "planning", "finance"],
+      "is_featured": false,
+      "difficulty_level": "intermediate"
+    },
+    {
+      "title": "Innovation Strategy Framework",
+      "content": "Create an innovation strategy for [COMPANY/DEPARTMENT]. Define: innovation objectives, areas of focus, process for idea generation/evaluation, resource allocation, partnership opportunities, and success metrics.",
+      "description": "Systematize innovation processes",
+      "tags": ["innovation", "strategy", "creativity"],
+      "is_featured": false,
+      "difficulty_level": "advanced"
+    },
+    {
+      "title": "Merger & Acquisition Analysis",
+      "content": "Analyze acquisition opportunity: [TARGET_COMPANY]. Assess: strategic fit, financial viability, cultural compatibility, integration risks, synergy opportunities, and recommended valuation range. Include deal-breakers.",
+      "description": "Evaluate M&A opportunities",
+      "tags": ["mergers", "acquisitions", "finance"],
+      "is_featured": false,
+      "difficulty_level": "advanced"
+    },
+    {
+      "title": "Strategic Initiative Tracker",
+      "content": "Create a strategic initiative tracker for [ORGANIZATION] tracking [NUMBER] initiatives. Include columns: initiative name, owner, timeline, budget, progress, metrics, blockers, and status. Update frequency: [FREQUENCY].",
+      "description": "Monitor strategic initiative progress",
+      "tags": ["tracking", "management", "reporting"],
+      "is_featured": false,
+      "difficulty_level": "beginner"
+    }
+  ]
+}

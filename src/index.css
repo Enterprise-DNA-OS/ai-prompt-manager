@@ -1,0 +1,270 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Brand Colors */
+    --brand: 262 80% 50%;
+    --brand-blue: 262 80% 50%;
+    --brand-orange: 39 100% 50%;
+    --brand-yellow: 42 100% 50%;
+    --brand-pink: 343 71% 54%;
+    --success: 142 71% 45%;
+    --warning: 38 92% 50%;
+    
+    /* Base Colors - Light Mode */
+    --background: 0 0% 100%;
+    --foreground: 0 0% 5%;
+    --card: 0 0% 100%;
+    --card-foreground: 0 0% 5%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 5%;
+    
+    /* Primary - Enterprise DNA Blue */
+    --primary: 262 80% 50%;
+    --primary-foreground: 0 0% 100%;
+    
+    /* Secondary */
+    --secondary: 39 100% 50%;
+    --secondary-foreground: 0 0% 100%;
+    
+    /* Muted */
+    --muted: 0 0% 96.1%;
+    --muted-foreground: 0 0% 45.1%;
+    
+    /* Accent - Orange */
+    --accent: 39 100% 50%;
+    --accent-foreground: 0 0% 100%;
+    
+    /* Destructive */
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 100%;
+    
+    /* UI */
+    --border: 0 0% 91.4%;
+    --input: 0 0% 91.4%;
+    --ring: 262 80% 50%;
+    --radius: 0.75rem;
+  }
+
+  .dark {
+    /* Dark Mode - Black backgrounds with glowing accents */
+    --background: 220 13% 9%;
+    --foreground: 0 0% 98%;
+    --card: 220 13% 13%;
+    --card-foreground: 0 0% 98%;
+    --popover: 220 13% 13%;
+    --popover-foreground: 0 0% 98%;
+    --primary: 262 80% 55%;
+    --primary-foreground: 0 0% 5%;
+    --secondary: 39 100% 55%;
+    --secondary-foreground: 0 0% 5%;
+    --muted: 220 13% 20%;
+    --muted-foreground: 0 0% 70%;
+    --accent: 39 100% 55%;
+    --accent-foreground: 0 0% 5%;
+    --destructive: 0 84% 40%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 220 13% 20%;
+    --input: 220 13% 20%;
+    --ring: 262 80% 55%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Poppins', sans-serif;
+    position: relative;
+    margin: 0;
+    padding: 0;
+    transition: background-color 0.3s ease, color 0.3s ease;
+  }
+
+  html {
+    height: 100%;
+  }
+
+  #root {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-semibold;
+  }
+}
+
+/* Hero Gradient Background */
+.hero {
+  background: linear-gradient(180deg, rgba(102, 84, 245, 0.1) 0%, rgba(0, 0, 0, 0) 100%);
+}
+
+.dark .hero {
+  background: linear-gradient(180deg, rgba(102, 84, 245, 0.15) 0%, rgba(0, 0, 0, 0.3) 100%);
+}
+
+/* Animations */
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0) rotate(var(--tw-rotate, 0));
+  }
+  50% {
+    transform: translateY(-20px) rotate(var(--tw-rotate, 0));
+  }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes floatingShapes {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-20px);
+  }
+}
+
+@keyframes glowPulse {
+  0%, 100% {
+    box-shadow: 0 0 20px rgba(102, 84, 245, 0.5);
+  }
+  50% {
+    box-shadow: 0 0 40px rgba(102, 84, 245, 0.8);
+  }
+}
+
+/* Component Classes */
+@layer components {
+  /* Card Hover Effects */
+  .card-hover {
+    @apply hover:shadow-lg transition-all duration-300 hover:border-brand/20 hover:scale-[1.02];
+  }
+
+  /* Glassmorphism */
+  .glassmorphism {
+    @apply bg-background/80 backdrop-blur-xs border border-white/10 dark:border-white/5;
+  }
+
+  .glassmorphism-subtle {
+    @apply bg-background/50 backdrop-blur border border-white/5 dark:border-white/10;
+  }
+
+  /* Gradient Shapes */
+  .gradient-shape {
+    @apply fixed pointer-events-none opacity-20;
+    z-index: -1;
+  }
+
+  /* Button Variants */
+  .btn-brand {
+    @apply bg-brand text-primary-foreground hover:bg-brand/90 transition-all duration-300 hover:shadow-lg hover:shadow-brand/25;
+  }
+
+  .btn-secondary {
+    @apply bg-secondary text-black hover:bg-secondary/90 transition-all duration-300 hover:shadow-lg hover:shadow-secondary/25;
+  }
+
+  /* Section Headers */
+  .section-header {
+    @apply text-center mb-12;
+  }
+
+  .section-title {
+    @apply text-3xl lg:text-4xl font-bold mb-4;
+  }
+
+  .section-subtitle {
+    @apply text-lg text-muted-foreground max-w-2xl mx-auto;
+  }
+
+  /* Brand Text */
+  .text-brand-accent {
+    @apply bg-gradient-to-r from-brand to-secondary bg-clip-text text-transparent;
+  }
+
+  /* Icon Badge */
+  .icon-badge {
+    @apply p-3 rounded-full bg-brand/10 flex items-center justify-center dark:bg-brand/20;
+  }
+
+  /* Transition Utilities */
+  .transition-smooth {
+    @apply transition-all duration-300 ease-out;
+  }
+
+  /* Hover Effects */
+  .hover-lift {
+    @apply hover:shadow-lg hover:-translate-y-1 transition-smooth;
+  }
+
+  /* Navigation Text */
+  .nav-text {
+    @apply text-foreground/80 hover:text-brand transition-colors duration-200;
+  }
+
+  /* Glow Effect for Dark Mode */
+  .glow-effect {
+    @apply dark:shadow-lg dark:shadow-brand/20;
+  }
+
+  .glow-orange {
+    @apply dark:shadow-lg dark:shadow-secondary/20;
+  }
+}
+
+/* Hero Section Specific */
+.hero-blur {
+  backdrop-filter: blur(100px);
+  -webkit-backdrop-filter: blur(100px);
+}
+
+.step-button-shadow {
+  box-shadow: 0 2px 4px rgba(102, 84, 245, 0.1);
+}
+
+/* Backdrop Blur Variants */
+@supports (backdrop-filter: blur(1px)) {
+  .backdrop-blur-xs {
+    backdrop-filter: blur(2px);
+  }
+}
+
+/* Dark Mode Specific Enhancements */
+.dark {
+  color-scheme: dark;
+}
+
+.dark section {
+  @apply transition-colors duration-300;
+}
+
+.dark .border {
+  @apply border-white/5;
+}
+
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.5;
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(supabase start:*)",
+      "Bash(supabase stop:*)",
+      "Bash(npx supabase:*)",
+      "Bash(dir /s /b \"c:\\\\Users\\\\GGPC\\\\CascadeProjects\\\\Prompt-Array\")",
+      "Bash(findstr:*)",
+      "Bash(git add:*)",
+      "Bash(git commit:*)",
+      "Bash(git push:*)",
+      "Bash(cat:*)",
+      "Bash(find:*)",
+      "Bash(rm:*)",
+      "Bash(wc:*)",
+      "Bash(grep:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

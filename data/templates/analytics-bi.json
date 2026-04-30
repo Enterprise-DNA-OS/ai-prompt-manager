@@ -1,0 +1,165 @@
+{
+  "category": "Analytics & BI",
+  "templates": [
+    {
+      "title": "Dashboard Design Brief",
+      "content": "Create a dashboard design brief for [STAKEHOLDERS]. Key metrics: [METRICS]. Data sources: [SOURCES]. Refresh frequency: [FREQUENCY]. Users: [NUMBER]. Include: wireframe descriptions, metric definitions, and drill-down requirements.",
+      "description": "Design analytical dashboards",
+      "tags": ["analytics", "dashboard", "bi"],
+      "is_featured": true,
+      "difficulty_level": "intermediate"
+    },
+    {
+      "title": "KPI Definition Framework",
+      "content": "Define KPIs for [BUSINESS_AREA]. Objectives: [GOALS]. Create: metric definitions, calculation methods, targets, benchmarks, and review cadences. Time period: [PERIOD]. Owner: [OWNER].",
+      "description": "Define business KPIs",
+      "tags": ["kpi", "analytics", "metrics"],
+      "is_featured": false,
+      "difficulty_level": "intermediate"
+    },
+    {
+      "title": "SQL Query Optimization",
+      "content": "Optimize this SQL query for [DATABASE_TYPE]: [PASTE_QUERY]. Analyze: execution plan, indexing opportunities, join logic, and performance metrics. Target improvement: [PERCENTAGE]%.",
+      "description": "Improve query performance",
+      "tags": ["sql", "database", "optimization"],
+      "is_featured": false,
+      "difficulty_level": "advanced"
+    },
+    {
+      "title": "Data Visualization Guide",
+      "content": "Create a data visualization guide for [DATA_TYPE]. Show: appropriate chart types for different analyses, best practices, color schemes, and examples. Audience: [TECHNICAL_LEVEL]. Tools: [TOOLS].",
+      "description": "Guide visualization choices",
+      "tags": ["data-visualization", "analytics", "design"],
+      "is_featured": false,
+      "difficulty_level": "intermediate"
+    },
+    {
+      "title": "Analytics Roadmap",
+      "content": "Create an analytics roadmap for [COMPANY]. Timeline: [DURATION]. Include: current state assessment, capability building, tool implementation, data infrastructure, and team development. Budget: [AMOUNT].",
+      "description": "Plan analytics maturity",
+      "tags": ["analytics", "strategy", "planning"],
+      "is_featured": false,
+      "difficulty_level": "advanced"
+    },
+    {
+      "title": "Data Quality Assessment",
+      "content": "Create a data quality assessment for [DATABASE/SYSTEM]. Evaluate: accuracy, completeness, consistency, timeliness. Include: quality scores, issues found, and remediation plan. Data: [DATA_DESCRIPTION].",
+      "description": "Audit data quality",
+      "tags": ["data-quality", "analytics", "audit"],
+      "is_featured": false,
+      "difficulty_level": "intermediate"
+    },
+    {
+      "title": "BI Tool Implementation Plan",
+      "content": "Create an implementation plan for [BI_TOOL]. Include: current state analysis, tool selection justification, deployment phases, training plan, and change management. Budget: [AMOUNT]. Timeline: [DURATION].",
+      "description": "Plan BI tool rollout",
+      "tags": ["bi-tools", "implementation", "strategy"],
+      "is_featured": false,
+      "difficulty_level": "advanced"
+    },
+    {
+      "title": "Data Warehouse Design",
+      "content": "Design a data warehouse for [BUSINESS]. Include: dimensional modeling, fact/dimension tables, ETL approach, data dictionary, and schema documentation. Data volume: [SIZE]. Users: [NUMBER].",
+      "description": "Design analytical data structures",
+      "tags": ["data-warehouse", "analytics", "architecture"],
+      "is_featured": false,
+      "difficulty_level": "advanced"
+    },
+    {
+      "title": "Predictive Analysis Framework",
+      "content": "Create a predictive analysis framework for [USE_CASE]. Include: data requirements, model selection, variables, testing methodology, and implementation plan. Target variable: [VARIABLE]. Accuracy goal: [PERCENTAGE]%.",
+      "description": "Build predictive models",
+      "tags": ["predictive-analytics", "ml", "data-science"],
+      "is_featured": false,
+      "difficulty_level": "advanced"
+    },
+    {
+      "title": "Cohort Analysis Guide",
+      "content": "Design a cohort analysis for [PRODUCT/SERVICE]. Define: cohort criteria, metrics to track, time periods, and analysis approach. Goal: [ANALYSIS_GOAL]. Data source: [SOURCE].",
+      "description": "Analyze user cohorts",
+      "tags": ["cohort-analysis", "analytics", "user-behavior"],
+      "is_featured": false,
+      "difficulty_level": "intermediate"
+    },
+    {
+      "title": "Funnel Analysis Template",
+      "content": "Create a funnel analysis for [PROCESS]. Stages: [STAGES]. Metrics: conversion rates, drop-off points. Include: optimization recommendations. Goal: [GOAL]. Current conversion: [PERCENTAGE]%.",
+      "description": "Analyze conversion funnels",
+      "tags": ["funnel-analysis", "analytics", "conversion"],
+      "is_featured": false,
+      "difficulty_level": "intermediate"
+    },
+    {
+      "title": "A/B Testing Plan",
+      "content": "Create an A/B testing plan for [EXPERIMENT]. Hypothesis: [HYPOTHESIS]. Variants: A and B. Metrics: [KEY_METRICS]. Duration: [TIME_PERIOD]. Sample size: [SAMPLE].",
+      "description": "Design controlled experiments",
+      "tags": ["a-b-testing", "experimentation", "analytics"],
+      "is_featured": false,
+      "difficulty_level": "intermediate"
+    },
+    {
+      "title": "Data Integration Plan",
+      "content": "Create a data integration plan for [SYSTEMS]. Include: data sources, integration methods, transformation logic, validation rules, and error handling. Update frequency: [FREQUENCY]. Data volume: [SIZE].",
+      "description": "Plan system data integration",
+      "tags": ["data-integration", "etl", "architecture"],
+      "is_featured": false,
+      "difficulty_level": "advanced"
+    },
+    {
+      "title": "Analytics Reporting Framework",
+      "content": "Create a reporting framework for [ORGANIZATION]. Define: report types, audiences, metrics, frequency, and distribution. Include: standard reports and ad-hoc request process. Tools: [TOOLS].",
+      "description": "Standardize business reporting",
+      "tags": ["reporting", "analytics", "dashboards"],
+      "is_featured": false,
+      "difficulty_level": "intermediate"
+    },
+    {
+      "title": "Customer Segmentation Analysis",
+      "content": "Create a customer segmentation for [BUSINESS]. Methods: RFM, behavioral, or demographic. Segments: [NUMBER]. For each: characteristics, size, value, and targeting strategy.",
+      "description": "Segment customers analytically",
+      "tags": ["segmentation", "analytics", "customer-insights"],
+      "is_featured": false,
+      "difficulty_level": "intermediate"
+    },
+    {
+      "title": "Data Governance Framework",
+      "content": "Create a data governance framework for [ORGANIZATION]. Include: data ownership, quality standards, access controls, and stewardship roles. Data sensitivity: [LEVEL]. Compliance: [REQUIREMENTS].",
+      "description": "Establish data governance",
+      "tags": ["data-governance", "compliance", "management"],
+      "is_featured": false,
+      "difficulty_level": "advanced"
+    },
+    {
+      "title": "Time Series Analysis Guide",
+      "content": "Create a time series analysis guide for [DATA]. Include: trend analysis, seasonality, forecasting, and anomaly detection methods. Data period: [DURATION]. Frequency: [FREQUENCY].",
+      "description": "Analyze time-based data",
+      "tags": ["time-series", "forecasting", "analytics"],
+      "is_featured": false,
+      "difficulty_level": "advanced"
+    },
+    {
+      "title": "Attribution Model Framework",
+      "content": "Design an attribution model for [MARKETING_CHANNELS]. Compare: first-touch, last-touch, linear, and data-driven models. Channels: [LIST]. Conversion value: [METRIC].",
+      "description": "Model marketing attribution",
+      "tags": ["attribution", "marketing-analytics", "analytics"],
+      "is_featured": false,
+      "difficulty_level": "advanced"
+    },
+    {
+      "title": "Business Metrics Glossary",
+      "content": "Create a business metrics glossary for [ORGANIZATION]. For each metric: definition, calculation, data source, owner, frequency, and target. Include: [NUMBER] metrics. Format: [FORMAT].",
+      "description": "Document metric definitions",
+      "tags": ["metrics", "documentation", "analytics"],
+      "is_featured": false,
+      "difficulty_level": "beginner"
+    },
+    {
+      "title": "Analytics Maturity Assessment",
+      "content": "Create an analytics maturity assessment for [ORGANIZATION]. Evaluate across: data infrastructure, tools, skills, culture. For each area: current state, gaps, and roadmap. Timeline: [DURATION].",
+      "description": "Assess analytics capabilities",
+      "tags": ["maturity-assessment", "strategy", "analytics"],
+      "is_featured": false,
+      "difficulty_level": "intermediate"
+    }
+  ]
+}

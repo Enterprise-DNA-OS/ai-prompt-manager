@@ -1,0 +1,165 @@
+{
+  "category": "Communication",
+  "templates": [
+    {
+      "title": "Email Writing Assistant",
+      "content": "Write a professional [EMAIL_TYPE] email to [RECIPIENT]. Purpose: [PURPOSE]. Key points to cover: [POINTS]. Tone: [TONE]. Length: [LENGTH]. Include: subject line, greeting, body, call-to-action, and closing.",
+      "description": "Draft professional emails quickly",
+      "tags": ["email", "writing", "communication"],
+      "is_featured": true,
+      "difficulty_level": "beginner"
+    },
+    {
+      "title": "Meeting Agenda Builder",
+      "content": "Create an agenda for a [MEETING_TYPE] meeting with [ATTENDEES]. Duration: [MINUTES]. Topics: [TOPICS]. Include: time allocations, facilitator notes, pre-read materials, and decision framework.",
+      "description": "Plan productive meetings",
+      "tags": ["meetings", "planning", "collaboration"],
+      "is_featured": false,
+      "difficulty_level": "beginner"
+    },
+    {
+      "title": "Presentation Structure Guide",
+      "content": "Outline a presentation on [TOPIC] for [AUDIENCE]. Duration: [MINUTES]. Format as: opening hook, main sections, key messages, supporting visuals, transitions, and strong closing. Include speaker notes.",
+      "description": "Structure compelling presentations",
+      "tags": ["presentations", "public-speaking", "communication"],
+      "is_featured": false,
+      "difficulty_level": "intermediate"
+    },
+    {
+      "title": "Feedback Giver Script",
+      "content": "Create a script for giving [TYPE_OF_FEEDBACK] feedback to [RECIPIENT] about [SITUATION]. Use: situation, behavior, impact, suggestion approach. Tone: [TONE]. Prepare for: objections, follow-up questions.",
+      "description": "Deliver constructive feedback effectively",
+      "tags": ["feedback", "communication", "management"],
+      "is_featured": false,
+      "difficulty_level": "intermediate"
+    },
+    {
+      "title": "Status Report Template",
+      "content": "Create a [FREQUENCY] status report for [PROJECT/TEAM]. Include sections: progress update, milestones, blockers, risks, next steps, and metrics. Report to: [STAKEHOLDERS]. Format: [PREFERRED_FORMAT].",
+      "description": "Write clear status reports",
+      "tags": ["reporting", "management", "communication"],
+      "is_featured": false,
+      "difficulty_level": "beginner"
+    },
+    {
+      "title": "Stakeholder Update Writer",
+      "content": "Write a stakeholder update for [PROJECT/INITIATIVE]. Audience: [STAKEHOLDERS]. Highlight: progress, wins, risks, next steps, and ask. Tone: [TONE]. Length: [LENGTH].",
+      "description": "Communicate with stakeholders effectively",
+      "tags": ["communication", "stakeholder-management", "updates"],
+      "is_featured": false,
+      "difficulty_level": "beginner"
+    },
+    {
+      "title": "Difficult Conversation Planner",
+      "content": "Plan a difficult conversation with [PERSON] about [TOPIC]. Prepare: opening statement, key points, anticipated objections, responses, and desired outcome. Tone: [TONE]. Goal: [GOAL].",
+      "description": "Prepare for challenging conversations",
+      "tags": ["communication", "difficult-conversations", "management"],
+      "is_featured": false,
+      "difficulty_level": "intermediate"
+    },
+    {
+      "title": "Crisis Communication Plan",
+      "content": "Create a crisis communication plan for [TYPE_OF_CRISIS]. Include: key messaging, stakeholder groups, communication channels, response timeline, designations (spokesperson, etc.), and media handling procedures.",
+      "description": "Prepare crisis communication strategies",
+      "tags": ["crisis", "communication", "management"],
+      "is_featured": false,
+      "difficulty_level": "advanced"
+    },
+    {
+      "title": "Negotiation Strategy Builder",
+      "content": "Build a negotiation strategy for [NEGOTIATION_TYPE]. Define: your goals, BATNA, the other party's priorities, key issues, opening position, walk-away points, and creative solutions.",
+      "description": "Prepare winning negotiations",
+      "tags": ["negotiation", "communication", "strategy"],
+      "is_featured": false,
+      "difficulty_level": "advanced"
+    },
+    {
+      "title": "Conflict Resolution Framework",
+      "content": "Create a conflict resolution approach for [CONFLICT_DESCRIPTION]. Use: problem identification, perspectives analysis, solution generation, negotiation tactics. Desired outcome: [OUTCOME]. Stakeholders: [PEOPLE].",
+      "description": "Resolve conflicts constructively",
+      "tags": ["conflict-resolution", "communication", "teamwork"],
+      "is_featured": false,
+      "difficulty_level": "intermediate"
+    },
+    {
+      "title": "Announcement Writer",
+      "content": "Write an announcement for [NEWS]. Recipients: [AUDIENCE]. Goal: [GOAL]. Include: what happened, why it matters, what changes, what's next, FAQs, and contact for questions.",
+      "description": "Communicate organizational news",
+      "tags": ["internal-communication", "announcements", "messaging"],
+      "is_featured": false,
+      "difficulty_level": "beginner"
+    },
+    {
+      "title": "Interview Preparation Guide",
+      "content": "Prepare for [INTERVIEW_TYPE] interview. Key topics to cover: [TOPICS]. Prepare: answers to common questions, examples (STAR format), questions to ask, body language tips.",
+      "description": "Ace interviews with preparation",
+      "tags": ["interviews", "preparation", "career"],
+      "is_featured": false,
+      "difficulty_level": "beginner"
+    },
+    {
+      "title": "Pitch Deck Outline",
+      "content": "Create a pitch deck outline for [PITCH_TYPE]. Include [DURATION] slides covering: problem, solution, market, business model, team, financial projections, and funding ask. Audience: [AUDIENCE].",
+      "description": "Structure persuasive pitches",
+      "tags": ["pitching", "presentations", "business"],
+      "is_featured": false,
+      "difficulty_level": "intermediate"
+    },
+    {
+      "title": "Team Communication Plan",
+      "content": "Create a team communication plan for [TEAM]. Define: communication channels, meeting cadences, reporting requirements, escalation procedures, and norms. Team size: [SIZE]. Distributed: [YES/NO].",
+      "description": "Establish communication norms",
+      "tags": ["team-management", "communication", "processes"],
+      "is_featured": false,
+      "difficulty_level": "intermediate"
+    },
+    {
+      "title": "Bad News Delivery Script",
+      "content": "Create a script for delivering bad news to [RECIPIENT(S)]. News: [BAD_NEWS]. Include: opening, factual explanation, impact, next steps, support offered. Tone: [TONE].",
+      "description": "Deliver bad news professionally",
+      "tags": ["communication", "difficult-conversations", "management"],
+      "is_featured": false,
+      "difficulty_level": "intermediate"
+    },
+    {
+      "title": "Public Speaking Tips & Script",
+      "content": "Prepare for a [SPEECH_TYPE] speech about [TOPIC]. Duration: [MINUTES]. Include: opening hook, main points with examples, transitions, audience engagement tactics, powerful closing, and speaker's notes.",
+      "description": "Deliver powerful speeches",
+      "tags": ["public-speaking", "presentations", "communication"],
+      "is_featured": false,
+      "difficulty_level": "intermediate"
+    },
+    {
+      "title": "Customer Service Response",
+      "content": "Draft a response to [CUSTOMER_COMPLAINT/FEEDBACK]. Issue: [DESCRIPTION]. Respond with: empathy, acknowledgment, explanation, solution, and next steps. Tone: [TONE].",
+      "description": "Handle customer communications skillfully",
+      "tags": ["customer-service", "communication", "problem-solving"],
+      "is_featured": false,
+      "difficulty_level": "beginner"
+    },
+    {
+      "title": "Networking Introduction Template",
+      "content": "Create a networking introduction for [CONTEXT]. About you: [INFO]. Goal: [GOAL]. Include: elevator pitch, questions to ask, listening techniques, and follow-up plan.",
+      "description": "Make memorable first impressions",
+      "tags": ["networking", "communication", "relationships"],
+      "is_featured": false,
+      "difficulty_level": "beginner"
+    },
+    {
+      "title": "Apology & Resolution Letter",
+      "content": "Write an apology letter for [SITUATION]. Take responsibility for: [WHAT_WENT_WRONG]. Include: genuine apology, explanation, restitution, and commitment to change. Tone: sincere and professional.",
+      "description": "Write meaningful apologies",
+      "tags": ["communication", "relationships", "responsibility"],
+      "is_featured": false,
+      "difficulty_level": "intermediate"
+    },
+    {
+      "title": "Communication Audit Framework",
+      "content": "Create a communication audit for [ORGANIZATION]. Evaluate: channels used, message consistency, frequency, effectiveness, alignment with goals. Include: strengths, gaps, and improvement recommendations.",
+      "description": "Assess communication effectiveness",
+      "tags": ["audit", "communication", "evaluation"],
+      "is_featured": false,
+      "difficulty_level": "intermediate"
+    }
+  ]
+}

@@ -1,0 +1,165 @@
+{
+  "category": "Project Management",
+  "templates": [
+    {
+      "title": "Project Charter Template",
+      "content": "Create a project charter for [PROJECT_NAME]. Include: business case, objectives (SMART), scope, constraints, timeline, budget, success criteria, key deliverables, risks, and stakeholders. Sponsor: [SPONSOR]. Duration: [DURATION].",
+      "description": "Define project scope and authority",
+      "tags": ["project-management", "planning", "governance"],
+      "is_featured": true,
+      "difficulty_level": "intermediate"
+    },
+    {
+      "title": "Gantt Chart Planner",
+      "content": "Create a Gantt chart for [PROJECT]. Tasks: [NUMBER]. Timeline: [DURATION]. Include: task dependencies, milestones, resource assignments, and critical path. Project constraints: [CONSTRAINTS].",
+      "description": "Plan project schedules visually",
+      "tags": ["project-management", "planning", "scheduling"],
+      "is_featured": false,
+      "difficulty_level": "intermediate"
+    },
+    {
+      "title": "Risk Management Plan",
+      "content": "Create a risk management plan for [PROJECT]. Identify [NUMBER] risks: probability, impact, mitigation strategy, owner, and contingency plan. Review frequency: [FREQUENCY]. Escalation procedures: [PROCEDURE].",
+      "description": "Proactively manage project risks",
+      "tags": ["risk-management", "planning", "project-management"],
+      "is_featured": false,
+      "difficulty_level": "intermediate"
+    },
+    {
+      "title": "Resource Planning Template",
+      "content": "Create a resource plan for [PROJECT]. Define: resource needs by role, allocation percentages, timeline, skill requirements, onboarding plan. Budget: [AMOUNT]. Team size: [SIZE].",
+      "description": "Allocate project resources effectively",
+      "tags": ["resource-planning", "project-management", "budgeting"],
+      "is_featured": false,
+      "difficulty_level": "intermediate"
+    },
+    {
+      "title": "Sprint Planning Guide",
+      "content": "Plan a [DURATION] sprint for [TEAM]. Include: sprint goals, user stories, estimation (story points), task breakdown, sprint capacity, and commitment. Team velocity: [VELOCITY]. Previous sprint: [DURATION].",
+      "description": "Run effective sprint planning",
+      "tags": ["agile", "scrum", "project-management"],
+      "is_featured": false,
+      "difficulty_level": "intermediate"
+    },
+    {
+      "title": "Stakeholder Register",
+      "content": "Create a stakeholder register for [PROJECT]. For each stakeholder: role, interest level, influence, expectations, communication plan. Include: engagement strategy and conflict resolution approach.",
+      "description": "Document and manage stakeholders",
+      "tags": ["stakeholder-management", "project-management", "communication"],
+      "is_featured": false,
+      "difficulty_level": "beginner"
+    },
+    {
+      "title": "Project Budget Template",
+      "content": "Create a project budget for [PROJECT]. Categories: [EXPENSE_TYPES]. Total budget: [AMOUNT]. Include: cost breakdown, contingency reserve, approval process, and variance tracking. Timeline: [DURATION].",
+      "description": "Plan and track project budgets",
+      "tags": ["budgeting", "finance", "project-management"],
+      "is_featured": false,
+      "difficulty_level": "intermediate"
+    },
+    {
+      "title": "Quality Assurance Plan",
+      "content": "Create a QA plan for [PROJECT]. Define: quality standards, testing strategy, defect management, acceptance criteria, and quality metrics. Deliverables: [LIST]. Testing budget: [PERCENTAGE_OF_BUDGET].",
+      "description": "Ensure project quality standards",
+      "tags": ["quality-assurance", "testing", "project-management"],
+      "is_featured": false,
+      "difficulty_level": "intermediate"
+    },
+    {
+      "title": "Change Management Plan",
+      "content": "Create a change management process for [PROJECT]. Define: change request process, evaluation criteria, approval authority, impact assessment, communication plan, and implementation procedure.",
+      "description": "Manage scope and requirement changes",
+      "tags": ["change-management", "project-management", "governance"],
+      "is_featured": false,
+      "difficulty_level": "intermediate"
+    },
+    {
+      "title": "Communication Plan",
+      "content": "Create a communication plan for [PROJECT]. Define: audiences, messages, frequency, channels, owner, and escalation. Project size: [SIZE]. Distributed: [YES/NO]. Duration: [LENGTH].",
+      "description": "Plan project communications",
+      "tags": ["communication", "project-management", "stakeholder-management"],
+      "is_featured": false,
+      "difficulty_level": "intermediate"
+    },
+    {
+      "title": "Status Report Template",
+      "content": "Create a [FREQUENCY] project status report format. Include: executive summary, progress metrics, accomplishments, issues/risks, upcoming activities, and budget status. For [PROJECT]. Audience: [STAKEHOLDERS].",
+      "description": "Report project progress regularly",
+      "tags": ["reporting", "project-management", "communication"],
+      "is_featured": false,
+      "difficulty_level": "beginner"
+    },
+    {
+      "title": "Retrospective Facilitator Guide",
+      "content": "Create a retrospective guide for [TEAM/PROJECT]. Include: agenda, time allocation, discussion prompts, voting/prioritization method, action items process. Duration: [MINUTES]. Team size: [SIZE].",
+      "description": "Run effective retrospectives",
+      "tags": ["agile", "retrospective", "continuous-improvement"],
+      "is_featured": false,
+      "difficulty_level": "beginner"
+    },
+    {
+      "title": "Issue & Risk Register",
+      "content": "Create an issue and risk register for [PROJECT]. For each: description, owner, status, priority, impact, due date, and mitigation. Update frequency: [FREQUENCY]. Escalation: [CRITERIA].",
+      "description": "Track and resolve issues",
+      "tags": ["issue-tracking", "risk-management", "project-management"],
+      "is_featured": false,
+      "difficulty_level": "intermediate"
+    },
+    {
+      "title": "Project Kickoff Agenda",
+      "content": "Create a kickoff agenda for [PROJECT]. Topics: [TOPICS]. Duration: [MINUTES]. Include: objectives, team introductions, roles/responsibilities, timeline, success criteria, and Q&A.",
+      "description": "Start projects successfully",
+      "tags": ["project-management", "meetings", "planning"],
+      "is_featured": false,
+      "difficulty_level": "beginner"
+    },
+    {
+      "title": "Scope Management Document",
+      "content": "Create a scope management plan for [PROJECT]. Define: scope statement, inclusions/exclusions, WBS (Work Breakdown Structure), scope validation process, and change control. Project size: [SIZE].",
+      "description": "Define and control project scope",
+      "tags": ["scope-management", "project-management", "planning"],
+      "is_featured": false,
+      "difficulty_level": "intermediate"
+    },
+    {
+      "title": "Dependency Matrix",
+      "content": "Create a dependency matrix for [PROJECT] tasks. Show: task relationships (dependencies), critical path, slack time, and sequencing logic. Number of tasks: [COUNT]. Timeline: [DURATION].",
+      "description": "Visualize task dependencies",
+      "tags": ["scheduling", "project-management", "planning"],
+      "is_featured": false,
+      "difficulty_level": "intermediate"
+    },
+    {
+      "title": "Lessons Learned Document",
+      "content": "Create a lessons learned template for [PROJECT]. Capture: what went well, what could improve, action items, root causes, and recommendations. Timeline: [DURATION]. Team size: [SIZE].",
+      "description": "Document project learnings",
+      "tags": ["project-management", "continuous-improvement", "documentation"],
+      "is_featured": false,
+      "difficulty_level": "beginner"
+    },
+    {
+      "title": "Resource Leveling Plan",
+      "content": "Create a resource leveling plan for [PROJECT]. Analyze: resource conflicts, overallocation, and optimization opportunities. Timeline: [DURATION]. Resources: [NUMBER] people.",
+      "description": "Optimize resource utilization",
+      "tags": ["resource-management", "project-management", "scheduling"],
+      "is_featured": false,
+      "difficulty_level": "advanced"
+    },
+    {
+      "title": "Procurement Planning",
+      "content": "Create a procurement plan for [PROJECT]. Define: what to procure, make-vs-buy analysis, vendor selection criteria, contract terms, and management approach. Budget: [AMOUNT]. Timeline: [DURATION].",
+      "description": "Plan project procurement",
+      "tags": ["procurement", "project-management", "sourcing"],
+      "is_featured": false,
+      "difficulty_level": "intermediate"
+    },
+    {
+      "title": "Project Closure Checklist",
+      "content": "Create a project closure checklist for [PROJECT]. Include: deliverable handoff, documentation, team release, lessons learned capture, budget closeout, and stakeholder sign-off.",
+      "description": "Close projects properly",
+      "tags": ["project-management", "closure", "documentation"],
+      "is_featured": false,
+      "difficulty_level": "beginner"
+    }
+  ]
+}

@@ -1,0 +1,165 @@
+{
+  "category": "Sales",
+  "templates": [
+    {
+      "title": "Sales Process Documentation",
+      "content": "Document a sales process for [PRODUCT/SERVICE]. Include: stages, activities, success criteria, tools, timeline. Deal size: [RANGE]. Sales cycle: [LENGTH]. Team size: [SIZE].",
+      "description": "Define sales methodologies",
+      "tags": ["sales", "process", "methodology"],
+      "is_featured": true,
+      "difficulty_level": "intermediate"
+    },
+    {
+      "title": "Sales Pitch Template",
+      "content": "Create a sales pitch for [PRODUCT/SERVICE]. Audience: [BUYER_PERSONA]. Duration: [TIME]. Include: problem statement, solution, differentiation, proof, and ask. Budget range: [RANGE].",
+      "description": "Develop winning pitches",
+      "tags": ["sales", "pitching", "persuasion"],
+      "is_featured": false,
+      "difficulty_level": "beginner"
+    },
+    {
+      "title": "Sales Objection Handler",
+      "content": "Create objection handling scripts for [PRODUCT]. Common objections: [LIST]. For each: acknowledge, clarify, respond with value proposition. Product: [DESCRIPTION].",
+      "description": "Handle sales objections",
+      "tags": ["sales", "objection-handling", "communication"],
+      "is_featured": false,
+      "difficulty_level": "beginner"
+    },
+    {
+      "title": "Sales Qualification Framework",
+      "content": "Create a lead qualification framework (e.g., BANT, MEDDIC) for [PRODUCT]. Criteria: [LIST]. Scoring system: [METHODOLOGY]. Target customer: [PROFILE].",
+      "description": "Qualify sales leads systematically",
+      "tags": ["sales", "lead-qualification", "pipeline"],
+      "is_featured": false,
+      "difficulty_level": "intermediate"
+    },
+    {
+      "title": "Sales Territory Plan",
+      "content": "Create a sales territory plan for [REGION]. Target accounts: [NUMBER]. Revenue goal: [AMOUNT]. Territory: [DESCRIPTION]. Sales manager: [NAME]. Includes: prospect list, strategy.",
+      "description": "Organize sales territories",
+      "tags": ["sales", "territory-management", "planning"],
+      "is_featured": false,
+      "difficulty_level": "intermediate"
+    },
+    {
+      "title": "Sales Compensation Plan",
+      "content": "Design a sales compensation plan. Base salary: [PERCENTAGE]. Commission: [PERCENTAGE]. Bonus triggers: [METRICS]. Team size: [SIZE]. Plan type: [TYPE (individual/team)].",
+      "description": "Create incentive compensation",
+      "tags": ["sales", "compensation", "management"],
+      "is_featured": false,
+      "difficulty_level": "intermediate"
+    },
+    {
+      "title": "Sales Forecasting Model",
+      "content": "Create a sales forecast for [PERIOD]. Historical data: [MONTHS]. Pipeline: [DETAILS]. Growth assumption: [PERCENTAGE]%. Confidence level: [PERCENTAGE]%.",
+      "description": "Predict sales performance",
+      "tags": ["sales", "forecasting", "analytics"],
+      "is_featured": false,
+      "difficulty_level": "intermediate"
+    },
+    {
+      "title": "Sales Demo Script",
+      "content": "Create a product demo script for [PRODUCT]. Duration: [MINUTES]. Key features to show: [LIST]. Audience: [BUYER_PERSONA]. Demo environment: [SETUP].",
+      "description": "Run effective product demos",
+      "tags": ["sales", "demo", "product"],
+      "is_featured": false,
+      "difficulty_level": "beginner"
+    },
+    {
+      "title": "Sales Enablement Framework",
+      "content": "Create a sales enablement program for [ORGANIZATION]. Include: training curriculum, content library, tools, coaching. Sales team size: [SIZE]. Onboarding: [TIMELINE].",
+      "description": "Empower sales teams",
+      "tags": ["sales", "enablement", "training"],
+      "is_featured": false,
+      "difficulty_level": "advanced"
+    },
+    {
+      "title": "Account-Based Marketing Plan",
+      "content": "Create an ABM plan for [HIGH_VALUE_ACCOUNTS]. Target accounts: [NUMBER]. Personalization: [LEVEL]. Budget: [AMOUNT]. Duration: [LENGTH].",
+      "description": "Plan account-based strategies",
+      "tags": ["abm", "account-management", "sales"],
+      "is_featured": false,
+      "difficulty_level": "advanced"
+    },
+    {
+      "title": "Sales Pipeline Dashboard",
+      "content": "Create a sales pipeline dashboard showing: opportunities by stage, deal size, probability, forecast. Update frequency: [FREQUENCY]. Stakeholders: [AUDIENCE].",
+      "description": "Monitor sales metrics",
+      "tags": ["sales", "analytics", "reporting"],
+      "is_featured": false,
+      "difficulty_level": "beginner"
+    },
+    {
+      "title": "Customer Success Plan",
+      "content": "Create a customer success plan for [NEW_CUSTOMER]. Onboarding: [TIMELINE]. Key outcomes: [GOALS]. Support model: [TYPE]. Account value: [AMOUNT].",
+      "description": "Ensure customer success",
+      "tags": ["customer-success", "account-management", "sales"],
+      "is_featured": false,
+      "difficulty_level": "intermediate"
+    },
+    {
+      "title": "Sales Training Curriculum",
+      "content": "Design a sales training curriculum for [TEAM]. Modules: [TOPICS]. Duration: [LENGTH]. Format: [DELIVERY]. Topics: [LIST]. Team size: [SIZE].",
+      "description": "Develop sales skills",
+      "tags": ["sales", "training", "development"],
+      "is_featured": false,
+      "difficulty_level": "intermediate"
+    },
+    {
+      "title": "Competitive Win/Loss Analysis",
+      "content": "Analyze wins and losses against [COMPETITORS]. Period: [TIMEFRAME]. Wins: [NUMBER]. Losses: [NUMBER]. Include: reasons, patterns, and strategy adjustments.",
+      "description": "Learn from competitive outcomes",
+      "tags": ["sales", "competitive-analysis", "strategy"],
+      "is_featured": false,
+      "difficulty_level": "intermediate"
+    },
+    {
+      "title": "Upsell & Cross-sell Strategy",
+      "content": "Create an upsell/cross-sell strategy for [PRODUCT_LINE]. Targets: [SEGMENTS]. Triggers: [CONDITIONS]. Expected revenue lift: [PERCENTAGE]%.",
+      "description": "Expand customer revenue",
+      "tags": ["sales", "growth", "strategy"],
+      "is_featured": false,
+      "difficulty_level": "intermediate"
+    },
+    {
+      "title": "Customer Testimonial Request",
+      "content": "Create a template to request customer testimonials for [PRODUCT]. Ask for: quote, metrics, use case, approval. Target: [CUSTOMER_SEGMENT]. Purpose: [USE].",
+      "description": "Gather social proof",
+      "tags": ["sales", "social-proof", "marketing"],
+      "is_featured": false,
+      "difficulty_level": "beginner"
+    },
+    {
+      "title": "Sales Metrics & KPIs",
+      "content": "Define sales KPIs for [ORGANIZATION]. Metrics: [LIST]. Targets: [NUMBERS]. Reporting: [FREQUENCY]. Team: [SIZE].",
+      "description": "Track sales performance",
+      "tags": ["sales", "metrics", "analytics"],
+      "is_featured": false,
+      "difficulty_level": "beginner"
+    },
+    {
+      "title": "Deal Desk Framework",
+      "content": "Create a deal desk framework for [ORGANIZATION]. Approval authority: [LEVELS]. Discount limits: [THRESHOLDS]. Escalation path: [PROCEDURE].",
+      "description": "Manage deal negotiations",
+      "tags": ["sales", "negotiations", "management"],
+      "is_featured": false,
+      "difficulty_level": "intermediate"
+    },
+    {
+      "title": "Partnership Channel Program",
+      "content": "Design a channel partner program for [PRODUCT]. Partner types: [TYPES]. Incentives: [STRUCTURE]. Support: [LEVEL]. Revenue goal: [TARGET].",
+      "description": "Build sales channels",
+      "tags": ["partnerships", "channels", "sales"],
+      "is_featured": false,
+      "difficulty_level": "advanced"
+    },
+    {
+      "title": "Sales Operations Playbook",
+      "content": "Create a sales operations playbook for [ORGANIZATION]. Processes: [AREAS]. Documentation: [STANDARD]. Tools: [STACK]. Team size: [SIZE].",
+      "description": "Document sales operations",
+      "tags": ["sales-operations", "process", "management"],
+      "is_featured": false,
+      "difficulty_level": "advanced"
+    }
+  ]
+}

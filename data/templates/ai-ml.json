@@ -1,0 +1,165 @@
+{
+  "category": "AI & ML",
+  "templates": [
+    {
+      "title": "Machine Learning Project Planner",
+      "content": "Create an ML project plan for [USE_CASE]. Include: problem definition, data requirements, model selection, success metrics, timeline, and resource allocation. Expected accuracy: [TARGET]%. Data size: [SIZE].",
+      "description": "Plan ML projects systematically",
+      "tags": ["machine-learning", "planning", "data-science"],
+      "is_featured": true,
+      "difficulty_level": "advanced"
+    },
+    {
+      "title": "Data Preparation Checklist",
+      "content": "Create a data preparation checklist for [ML_TASK]. Include: data collection, cleaning, transformation, feature engineering, validation, and testing. Data type: [TYPE]. Volume: [SIZE].",
+      "description": "Prepare data for ML models",
+      "tags": ["data-preparation", "machine-learning", "data-science"],
+      "is_featured": false,
+      "difficulty_level": "intermediate"
+    },
+    {
+      "title": "Model Selection Framework",
+      "content": "Create a model selection framework for [PROBLEM_TYPE]. Compare algorithms for: [CRITERIA]. Include: pros/cons, complexity, accuracy estimates. Problem: [DESCRIPTION]. Constraints: [CONSTRAINTS].",
+      "description": "Choose appropriate ML models",
+      "tags": ["model-selection", "machine-learning", "algorithms"],
+      "is_featured": false,
+      "difficulty_level": "advanced"
+    },
+    {
+      "title": "Hyperparameter Tuning Guide",
+      "content": "Create a hyperparameter tuning guide for [MODEL]. Parameters to optimize: [LIST]. Include: search space, optimization methods, validation strategy. Data: [DESCRIPTION].",
+      "description": "Optimize model performance",
+      "tags": ["hyperparameter-tuning", "machine-learning", "optimization"],
+      "is_featured": false,
+      "difficulty_level": "advanced"
+    },
+    {
+      "title": "Model Evaluation Framework",
+      "content": "Create a model evaluation framework for [USE_CASE]. Define: metrics, baselines, testing procedures, cross-validation strategy. Problem type: [TYPE]. Data split: [PERCENTAGES].",
+      "description": "Evaluate model performance",
+      "tags": ["model-evaluation", "machine-learning", "testing"],
+      "is_featured": false,
+      "difficulty_level": "intermediate"
+    },
+    {
+      "title": "Feature Engineering Playbook",
+      "content": "Create a feature engineering playbook for [PROBLEM]. Include: feature types, engineering techniques, selection methods, and validation. Problem domain: [DOMAIN]. Features to create: [NUMBER].",
+      "description": "Guide feature development",
+      "tags": ["feature-engineering", "machine-learning", "data-science"],
+      "is_featured": false,
+      "difficulty_level": "advanced"
+    },
+    {
+      "title": "AI Ethics Checklist",
+      "content": "Create an ethics checklist for [AI_SYSTEM]. Evaluate: fairness, transparency, accountability, bias, privacy, security. Model: [DESCRIPTION]. Deployment: [CONTEXT].",
+      "description": "Ensure ethical AI development",
+      "tags": ["ethics", "ai", "governance"],
+      "is_featured": false,
+      "difficulty_level": "intermediate"
+    },
+    {
+      "title": "Model Deployment Strategy",
+      "content": "Create a deployment strategy for [ML_MODEL]. Include: deployment architecture, A/B testing plan, monitoring setup, and rollback procedures. Expected traffic: [VOLUME]. SLA: [REQUIREMENTS].",
+      "description": "Deploy ML models safely",
+      "tags": ["deployment", "machine-learning", "operations"],
+      "is_featured": false,
+      "difficulty_level": "advanced"
+    },
+    {
+      "title": "Model Monitoring Framework",
+      "content": "Create a monitoring framework for [DEPLOYED_MODEL]. Metrics: accuracy, drift, latency, errors. Alert thresholds: [THRESHOLDS]. Review frequency: [FREQUENCY].",
+      "description": "Monitor ML model performance",
+      "tags": ["monitoring", "machine-learning", "operations"],
+      "is_featured": false,
+      "difficulty_level": "intermediate"
+    },
+    {
+      "title": "Transfer Learning Guide",
+      "content": "Create a transfer learning strategy for [TASK]. Pretrained model: [MODEL]. Fine-tuning approach: [APPROACH]. Data size: [SIZE]. Include: layer freezing strategy and training plan.",
+      "description": "Leverage pretrained models",
+      "tags": ["transfer-learning", "deep-learning", "machine-learning"],
+      "is_featured": false,
+      "difficulty_level": "advanced"
+    },
+    {
+      "title": "Neural Network Architecture Design",
+      "content": "Design a neural network for [USE_CASE]. Define: layers, neurons, activation functions, loss function, optimizer. Input shape: [SHAPE]. Output: [TYPE]. Problem: [DESCRIPTION].",
+      "description": "Design neural networks",
+      "tags": ["deep-learning", "neural-networks", "machine-learning"],
+      "is_featured": false,
+      "difficulty_level": "advanced"
+    },
+    {
+      "title": "Time Series Forecasting Model",
+      "content": "Create a time series forecasting model for [DATA_SERIES]. Approach: [APPROACH (ARIMA/Prophet/LSTM)]. Forecast period: [LENGTH]. Data history: [DURATION]. Accuracy target: [PERCENTAGE]%.",
+      "description": "Build forecasting models",
+      "tags": ["forecasting", "time-series", "machine-learning"],
+      "is_featured": false,
+      "difficulty_level": "advanced"
+    },
+    {
+      "title": "Classification Model Development",
+      "content": "Develop a classification model for [PROBLEM]. Classes: [NUMBER]. Include: data preparation, model selection, training, evaluation, and deployment. Class balance: [BALANCED/IMBALANCED].",
+      "description": "Build classification models",
+      "tags": ["classification", "supervised-learning", "machine-learning"],
+      "is_featured": false,
+      "difficulty_level": "intermediate"
+    },
+    {
+      "title": "Clustering Analysis Framework",
+      "content": "Create a clustering analysis framework for [DATA]. Algorithms: [WHICH]. Optimal clusters: [NUMBER]. Include: distance metrics, validation, and interpretation. Data points: [SIZE].",
+      "description": "Perform unsupervised clustering",
+      "tags": ["clustering", "unsupervised-learning", "machine-learning"],
+      "is_featured": false,
+      "difficulty_level": "intermediate"
+    },
+    {
+      "title": "Recommendation System Design",
+      "content": "Design a recommendation system for [PLATFORM]. Approach: [COLLABORATIVE/CONTENT/HYBRID]. Users: [NUMBER]. Items: [NUMBER]. Goal: [METRIC].",
+      "description": "Create recommendation engines",
+      "tags": ["recommendation-systems", "machine-learning", "personalization"],
+      "is_featured": false,
+      "difficulty_level": "advanced"
+    },
+    {
+      "title": "Natural Language Processing Pipeline",
+      "content": "Create an NLP pipeline for [TASK]. Include: text preprocessing, tokenization, feature extraction, model selection. Language: [LANGUAGE]. Data size: [SIZE].",
+      "description": "Build NLP applications",
+      "tags": ["nlp", "natural-language-processing", "machine-learning"],
+      "is_featured": false,
+      "difficulty_level": "advanced"
+    },
+    {
+      "title": "Computer Vision Model Builder",
+      "content": "Build a computer vision model for [USE_CASE]. Task: [CLASSIFICATION/DETECTION/SEGMENTATION]. Architecture: [SUGGESTED]. Dataset: [SIZE] images. Accuracy target: [PERCENTAGE]%.",
+      "description": "Develop vision models",
+      "tags": ["computer-vision", "deep-learning", "machine-learning"],
+      "is_featured": false,
+      "difficulty_level": "advanced"
+    },
+    {
+      "title": "ML Debugging Guide",
+      "content": "Create an ML debugging guide for [PROBLEM]. Address: poor performance, overfitting, underfitting, data issues. Include: diagnostic techniques and solutions.",
+      "description": "Debug ML model issues",
+      "tags": ["debugging", "machine-learning", "troubleshooting"],
+      "is_featured": false,
+      "difficulty_level": "advanced"
+    },
+    {
+      "title": "Model Interpretability Framework",
+      "content": "Create a model interpretability framework for [MODEL]. Include: feature importance, SHAP values, LIME explanations, decision boundaries. Model type: [TYPE]. Interpretability need: [LEVEL].",
+      "description": "Explain ML model decisions",
+      "tags": ["interpretability", "explainability", "machine-learning"],
+      "is_featured": false,
+      "difficulty_level": "advanced"
+    },
+    {
+      "title": "ML Infrastructure Setup",
+      "content": "Design an ML infrastructure for [ORGANIZATION]. Include: data storage, processing, training, serving, monitoring. Scale: [SIZE]. Budget: [AMOUNT].",
+      "description": "Set up ML infrastructure",
+      "tags": ["mlops", "infrastructure", "machine-learning"],
+      "is_featured": false,
+      "difficulty_level": "advanced"
+    }
+  ]
+}

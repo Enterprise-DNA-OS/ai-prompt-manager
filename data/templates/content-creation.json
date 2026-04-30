@@ -1,0 +1,165 @@
+{
+  "category": "Content Creation",
+  "templates": [
+    {
+      "title": "Blog Post Outline Generator",
+      "content": "Create a detailed blog post outline for the topic: [TOPIC]. Target audience: [AUDIENCE]. Length: [LENGTH]. Include: hook, introduction, main sections with subsections, key points, call-to-action, and metadata (title, meta description, keywords).",
+      "description": "Generate structured blog post outlines with SEO considerations",
+      "tags": ["writing", "seo", "blog"],
+      "is_featured": true,
+      "difficulty_level": "beginner"
+    },
+    {
+      "title": "Social Media Content Calendar",
+      "content": "Create a [TIME_PERIOD] social media content calendar for [PLATFORM(S)]. Include: posting schedule, content themes, captions, hashtags, and engagement strategies. Audience: [DESCRIPTION]. Brand voice: [TONE].",
+      "description": "Plan social media content strategy and calendar",
+      "tags": ["social-media", "marketing", "planning"],
+      "is_featured": false,
+      "difficulty_level": "beginner"
+    },
+    {
+      "title": "Video Script Writer",
+      "content": "Write a [LENGTH] video script for [VIDEO_TYPE] about [TOPIC]. Include: opener, main segments with talking points, transitions, pacing cues, and call-to-action. Target audience: [AUDIENCE]. Tone: [TONE].",
+      "description": "Create engaging video scripts with pacing notes",
+      "tags": ["video", "scripting", "production"],
+      "is_featured": false,
+      "difficulty_level": "intermediate"
+    },
+    {
+      "title": "Newsletter Format Designer",
+      "content": "Design a [FREQUENCY] newsletter format for [TOPIC/AUDIENCE]. Include: sections, content types, tone, format guidelines, editor's process, and reader engagement strategies. Provide template structure and example content.",
+      "description": "Create newsletter formats and editorial guidelines",
+      "tags": ["newsletter", "email", "content"],
+      "is_featured": false,
+      "difficulty_level": "beginner"
+    },
+    {
+      "title": "SEO Content Brief Creator",
+      "content": "Create an SEO content brief for [TARGET_KEYWORD]. Include: keyword research, search intent, competitor analysis, content structure, internal linking strategy, and meta tags. Target ranking position: [POSITION]. Content type: [TYPE].",
+      "description": "Write SEO-optimized content briefs",
+      "tags": ["seo", "content-marketing", "optimization"],
+      "is_featured": false,
+      "difficulty_level": "intermediate"
+    },
+    {
+      "title": "Long-form Article Writer",
+      "content": "Write a comprehensive [LENGTH] article about [TOPIC] for [PUBLICATION/AUDIENCE]. Include: original research, expert quotes, data visualization descriptions, practical examples, and actionable insights. Tone: [TONE]. Level: [EXPERTISE_LEVEL].",
+      "description": "Create in-depth, well-researched articles",
+      "tags": ["writing", "journalism", "research"],
+      "is_featured": false,
+      "difficulty_level": "intermediate"
+    },
+    {
+      "title": "Product Description Writer",
+      "content": "Write a compelling product description for [PRODUCT]. Highlight: key features, benefits, target customer, use cases, and unique value proposition. Include: technical specs, size/availability info, and call-to-action. Style: [TONE].",
+      "description": "Create persuasive product descriptions",
+      "tags": ["copywriting", "ecommerce", "marketing"],
+      "is_featured": false,
+      "difficulty_level": "beginner"
+    },
+    {
+      "title": "Email Campaign Copywriter",
+      "content": "Write email copy for [CAMPAIGN_TYPE] campaign. Goals: [GOALS]. Include: subject line (3 options), preview text, body copy, button text, and segmentation strategy. Target audience: [AUDIENCE]. Tone: [TONE].",
+      "description": "Create high-converting email campaign copy",
+      "tags": ["email", "copywriting", "marketing"],
+      "is_featured": false,
+      "difficulty_level": "intermediate"
+    },
+    {
+      "title": "Podcast Episode Outline",
+      "content": "Create an outline for a [LENGTH] podcast episode: [TOPIC]. Include: intro hook, interview questions (if applicable), discussion points, stories/examples, and conclusion. Guest: [GUEST_INFO]. Tone: [TONE].",
+      "description": "Plan podcast episodes with discussion points",
+      "tags": ["podcast", "audio", "content"],
+      "is_featured": false,
+      "difficulty_level": "beginner"
+    },
+    {
+      "title": "Landing Page Copy Builder",
+      "content": "Write copy for a landing page for [PRODUCT/SERVICE]. Include: headline, subheadline, value proposition, features/benefits, social proof section, FAQ, and CTA buttons. Target audience: [AUDIENCE]. Goal: [CONVERSION_GOAL].",
+      "description": "Create high-conversion landing page copy",
+      "tags": ["copywriting", "marketing", "conversion"],
+      "is_featured": false,
+      "difficulty_level": "intermediate"
+    },
+    {
+      "title": "Hashtag Strategy Creator",
+      "content": "Develop a hashtag strategy for [PLATFORM] for [INDUSTRY/NICHE]. Include: primary hashtags, trending hashtags to monitor, branded hashtags, competitor hashtags to track. Usage guidelines: [FREQUENCY/PLACEMENT]. Audience: [DESCRIPTION].",
+      "description": "Create data-driven hashtag strategies",
+      "tags": ["social-media", "strategy", "marketing"],
+      "is_featured": false,
+      "difficulty_level": "beginner"
+    },
+    {
+      "title": "Case Study Writer",
+      "content": "Write a case study for [CLIENT/PROJECT]. Include: client background, challenge, solution, implementation, results/metrics, key lessons, and callout quotes. Length: [LENGTH]. Include images/data visualization descriptions.",
+      "description": "Create compelling case studies with metrics",
+      "tags": ["case-studies", "content", "marketing"],
+      "is_featured": false,
+      "difficulty_level": "intermediate"
+    },
+    {
+      "title": "Webinar Script Creator",
+      "content": "Create a [LENGTH] webinar script for [TOPIC]. Include: introduction, agenda, main content sections, speaker notes, Q&A handling, and call-to-action. Audience level: [LEVEL]. Include slide descriptions.",
+      "description": "Write webinar scripts with speaker notes",
+      "tags": ["webinar", "education", "marketing"],
+      "is_featured": false,
+      "difficulty_level": "intermediate"
+    },
+    {
+      "title": "Press Release Writer",
+      "content": "Write a press release for [NEWS_TYPE]: [ANNOUNCEMENT]. Include: compelling headline, lead paragraph (5Ws), body details, boilerplate section, and media contact info. Tone: [TONE]. Target media: [OUTLETS].",
+      "description": "Create newsworthy press releases",
+      "tags": ["pr", "media", "marketing"],
+      "is_featured": false,
+      "difficulty_level": "intermediate"
+    },
+    {
+      "title": "Blog Topic Generator",
+      "content": "Generate [NUMBER] blog topic ideas for [INDUSTRY/NICHE]. Focus on: [KEYWORDS/THEMES]. For each topic provide: title, outline, target audience, estimated length, and potential traffic impact. Consider: seasonality, trends, and evergreen content.",
+      "description": "Brainstorm SEO-friendly blog topics",
+      "tags": ["content-strategy", "blogging", "seo"],
+      "is_featured": false,
+      "difficulty_level": "beginner"
+    },
+    {
+      "title": "Storytelling Framework",
+      "content": "Create a storytelling framework for [BRAND/PRODUCT]. Include: brand story arc, customer success stories to tell, emotional hooks, story templates for different channels, and examples. Use: [STORYTELLING_APPROACH].",
+      "description": "Develop brand storytelling frameworks",
+      "tags": ["branding", "storytelling", "marketing"],
+      "is_featured": false,
+      "difficulty_level": "intermediate"
+    },
+    {
+      "title": "Content Repurposing Plan",
+      "content": "Create a repurposing strategy for [SOURCE_CONTENT] (e.g., [CONTENT_TYPE]). Show how to adapt it into: [TARGET_FORMATS]. Include: modifications needed, platform-specific optimization, timeline, and cross-linking strategy.",
+      "description": "Maximize content ROI through repurposing",
+      "tags": ["content-strategy", "efficiency", "marketing"],
+      "is_featured": false,
+      "difficulty_level": "intermediate"
+    },
+    {
+      "title": "Ad Copy Generator",
+      "content": "Create [NUMBER] variations of ad copy for [PLATFORM] advertising [PRODUCT/SERVICE]. Include: headline, description, CTA button text. USP: [UNIQUE_VALUE]. Audience: [DEMOGRAPHICS]. Test different angles: [ANGLES_TO_TEST].",
+      "description": "Generate high-performing ad copy variations",
+      "tags": ["advertising", "copywriting", "marketing"],
+      "is_featured": false,
+      "difficulty_level": "beginner"
+    },
+    {
+      "title": "Content Audit Template",
+      "content": "Create a content audit template for [INDUSTRY/WEBSITE]. Include: content inventory checklist, performance metrics to track, SEO assessment criteria, user engagement evaluation, and improvement recommendations framework.",
+      "description": "Plan content audits and optimization",
+      "tags": ["content-strategy", "seo", "audit"],
+      "is_featured": false,
+      "difficulty_level": "intermediate"
+    },
+    {
+      "title": "Brand Voice Guidelines",
+      "content": "Create brand voice guidelines for [COMPANY/BRAND]. Define: personality traits, tone variations by channel, word choices to embrace/avoid, writing style, examples, and guidelines for [SPECIFIC_SCENARIOS]. Include visual brand voice examples.",
+      "description": "Establish consistent brand voice across content",
+      "tags": ["branding", "guidelines", "communication"],
+      "is_featured": false,
+      "difficulty_level": "intermediate"
+    }
+  ]
+}

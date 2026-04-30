@@ -1,0 +1,165 @@
+{
+  "category": "Marketing",
+  "templates": [
+    {
+      "title": "Campaign Strategy Builder",
+      "content": "Create a [DURATION] marketing campaign strategy for [PRODUCT/SERVICE]. Define: goals (SMART metrics), target audience, messaging, channels, tactics, timeline, budget allocation, and KPIs. Campaign name: [NAME]. Budget: [AMOUNT].",
+      "description": "Plan integrated marketing campaigns",
+      "tags": ["marketing", "campaigns", "strategy"],
+      "is_featured": true,
+      "difficulty_level": "intermediate"
+    },
+    {
+      "title": "Customer Journey Mapper",
+      "content": "Map the customer journey for [PRODUCT/SERVICE]. Include stages: awareness, consideration, decision, retention. For each stage: touchpoints, messaging, content needs, pain points, and optimization opportunities.",
+      "description": "Visualize customer experiences",
+      "tags": ["customer-experience", "journey", "marketing"],
+      "is_featured": false,
+      "difficulty_level": "intermediate"
+    },
+    {
+      "title": "SEO Strategy Plan",
+      "content": "Create an SEO strategy for [WEBSITE/DOMAIN]. Include: keyword research, on-page optimization, technical SEO, link-building plan, content strategy, and reporting dashboard. Target keywords: [KEYWORDS]. Goal: [RANKING_GOAL].",
+      "description": "Build comprehensive SEO strategies",
+      "tags": ["seo", "digital-marketing", "optimization"],
+      "is_featured": false,
+      "difficulty_level": "intermediate"
+    },
+    {
+      "title": "Social Media Strategy",
+      "content": "Develop a social media strategy for [PLATFORMS]. Include: audience analysis, content pillars, posting frequency, engagement tactics, influencer partnerships, and monthly goals. Audience: [DESCRIPTION]. Tone: [VOICE].",
+      "description": "Plan social media presence",
+      "tags": ["social-media", "marketing", "engagement"],
+      "is_featured": false,
+      "difficulty_level": "intermediate"
+    },
+    {
+      "title": "Email Marketing Plan",
+      "content": "Create an email marketing plan for [AUDIENCE]. Include: segmentation strategy, email types (welcome, promotional, educational), frequency, automation flows, A/B testing plan, and metrics to track. List size: [SIZE].",
+      "description": "Design email marketing strategies",
+      "tags": ["email-marketing", "automation", "engagement"],
+      "is_featured": false,
+      "difficulty_level": "intermediate"
+    },
+    {
+      "title": "Influencer Partnership Program",
+      "content": "Design an influencer marketing program for [BRAND/PRODUCT]. Define: partner criteria, content requirements, compensation model, performance metrics, and relationship management. Target follower size: [SIZE]. Budget: [AMOUNT].",
+      "description": "Structure influencer collaborations",
+      "tags": ["influencer-marketing", "partnerships", "strategy"],
+      "is_featured": false,
+      "difficulty_level": "intermediate"
+    },
+    {
+      "title": "PPC Advertising Strategy",
+      "content": "Create a PPC advertising strategy for [PLATFORM (Google/Facebook/LinkedIn)]. Include: audience targeting, keyword/interest selection, ad copy variations, landing page strategy, budget allocation, and conversion tracking.",
+      "description": "Design high-ROI paid advertising",
+      "tags": ["ppc", "advertising", "paid-media"],
+      "is_featured": false,
+      "difficulty_level": "intermediate"
+    },
+    {
+      "title": "Content Marketing Roadmap",
+      "content": "Create a [DURATION] content marketing roadmap for [BUSINESS]. Define: content themes, publishing schedule, formats (blog, video, podcast), distribution channels, promotion strategy, and measurement framework.",
+      "description": "Plan content marketing initiatives",
+      "tags": ["content-marketing", "strategy", "planning"],
+      "is_featured": false,
+      "difficulty_level": "intermediate"
+    },
+    {
+      "title": "Brand Positioning Statement",
+      "content": "Develop a brand positioning statement for [COMPANY/PRODUCT]. Include: target market, category, key benefits, unique selling proposition, emotional benefits, and supporting proof points. Competitor differentiation from: [COMPETITORS].",
+      "description": "Clarify market positioning",
+      "tags": ["branding", "positioning", "strategy"],
+      "is_featured": false,
+      "difficulty_level": "intermediate"
+    },
+    {
+      "title": "Marketing Funnel Optimizer",
+      "content": "Analyze and optimize the marketing funnel for [BUSINESS]. Current funnel: [CURRENT_METRICS]. Identify: drop-off points, conversion opportunities, and optimization tactics for each stage (awareness, consideration, decision, loyalty).",
+      "description": "Improve conversion funnels",
+      "tags": ["marketing", "conversion", "optimization"],
+      "is_featured": false,
+      "difficulty_level": "intermediate"
+    },
+    {
+      "title": "Event Marketing Plan",
+      "content": "Create an event marketing plan for [EVENT_TYPE]. Include: event objectives, target audience, promotion strategy, content plan, post-event engagement, and measurement metrics. Expected attendance: [NUMBER]. Budget: [AMOUNT].",
+      "description": "Plan events strategically",
+      "tags": ["event-marketing", "engagement", "planning"],
+      "is_featured": false,
+      "difficulty_level": "intermediate"
+    },
+    {
+      "title": "Referral Program Designer",
+      "content": "Design a referral program for [PRODUCT/SERVICE]. Define: incentive structure, referrer benefits, referee benefits, mechanics, tracking system, fraud prevention, and promotion strategy.",
+      "description": "Create viral referral programs",
+      "tags": ["growth-marketing", "referrals", "acquisition"],
+      "is_featured": false,
+      "difficulty_level": "intermediate"
+    },
+    {
+      "title": "Community Building Strategy",
+      "content": "Create a community building strategy for [BRAND/PRODUCT]. Include: community vision, engagement tactics, moderation guidelines, content calendar, member benefits, and growth milestones. Community platform: [PLATFORM].",
+      "description": "Build engaged communities",
+      "tags": ["community", "engagement", "loyalty"],
+      "is_featured": false,
+      "difficulty_level": "intermediate"
+    },
+    {
+      "title": "Marketing Automation Workflow",
+      "content": "Design a marketing automation workflow for [USE_CASE]. Map: triggers, email sequences, decision points, conditional logic, and actions. Segment: [TARGET_SEGMENT]. Goal: [CONVERSION_GOAL].",
+      "description": "Automate marketing sequences",
+      "tags": ["marketing-automation", "email", "efficiency"],
+      "is_featured": false,
+      "difficulty_level": "intermediate"
+    },
+    {
+      "title": "PR Strategy Framework",
+      "content": "Create a PR strategy for [COMPANY/BRAND]. Include: key messages, target media outlets, influencer outreach, press release calendar, crisis communication plan, and success metrics.",
+      "description": "Manage public relations strategically",
+      "tags": ["pr", "communications", "media"],
+      "is_featured": false,
+      "difficulty_level": "intermediate"
+    },
+    {
+      "title": "Customer Retention Strategy",
+      "content": "Design a customer retention strategy to improve retention from [CURRENT_RATE]% to [TARGET_RATE]%. Include: churn analysis, loyalty tactics, engagement programs, win-back campaigns, and measurement framework.",
+      "description": "Reduce churn and increase loyalty",
+      "tags": ["retention", "loyalty", "customer-success"],
+      "is_featured": false,
+      "difficulty_level": "intermediate"
+    },
+    {
+      "title": "Market Testing Plan",
+      "content": "Create a market testing plan for [PRODUCT/CAMPAIGN]. Define: test objectives, target segments, test metrics, duration, success criteria, and decision framework. Test budget: [AMOUNT]. Timeline: [DURATION].",
+      "description": "Validate ideas before full launch",
+      "tags": ["testing", "validation", "strategy"],
+      "is_featured": false,
+      "difficulty_level": "intermediate"
+    },
+    {
+      "title": "Brand Loyalty Program",
+      "content": "Design a loyalty program for [BRAND/STORE]. Include: reward structure, tiers, point mechanics, benefits, redemption options, member communication, and ROI projections.",
+      "description": "Create customer loyalty programs",
+      "tags": ["loyalty", "customer-experience", "marketing"],
+      "is_featured": false,
+      "difficulty_level": "intermediate"
+    },
+    {
+      "title": "Competitive Messaging Strategy",
+      "content": "Develop competitive messaging for [COMPANY] against [MAIN_COMPETITORS]. Create messaging that: addresses key objections, highlights unique strengths, resonates with target audience, and positions against competitive threats.",
+      "description": "Create winning competitive messages",
+      "tags": ["messaging", "positioning", "competition"],
+      "is_featured": false,
+      "difficulty_level": "intermediate"
+    },
+    {
+      "title": "Marketing Dashboard Template",
+      "content": "Create a marketing dashboard template tracking: website traffic, lead generation, conversion rates, campaign performance, customer acquisition cost, lifetime value, and ROI. Update frequency: [FREQUENCY]. Tools: [TOOLS].",
+      "description": "Monitor marketing metrics",
+      "tags": ["analytics", "reporting", "metrics"],
+      "is_featured": false,
+      "difficulty_level": "beginner"
+    }
+  ]
+}

@@ -1,0 +1,173 @@
+{
+  "category": "Development",
+  "templates": [
+    {
+      "title": "Code Review Checklist Generator",
+      "content": "Create a comprehensive code review checklist for [LANGUAGE/FRAMEWORK]. Include sections for: code quality, security, performance, testing, and documentation. Focus on [SPECIFIC_AREA]. Format as: ✓ [item], ✗ [item] with brief explanation.",
+      "description": "Generate customized code review checklists for any programming language or framework",
+      "tags": ["code-review", "quality", "development"],
+      "is_featured": true,
+      "difficulty_level": "intermediate"
+    },
+    {
+      "title": "API Endpoint Specification Writer",
+      "content": "Write a detailed API endpoint specification for [ENDPOINT_PURPOSE]. Include: method (GET/POST/PUT/DELETE), path, authentication, request body schema, response schema (200/400/401/404/500), rate limits, and example cURL request. Use JSON Schema format.",
+      "description": "Create detailed API specifications with schemas and examples",
+      "tags": ["api-design", "backend", "documentation"],
+      "is_featured": false,
+      "difficulty_level": "intermediate"
+    },
+    {
+      "title": "Database Migration Writer",
+      "content": "Write a [DATABASE_TYPE] migration for [CHANGE_DESCRIPTION]. Include: up and down migrations, data preservation strategies, rollback procedures, and performance considerations for [ESTIMATED_DATA_SIZE] records.",
+      "description": "Generate safe database migrations with rollback procedures",
+      "tags": ["database", "migrations", "backend"],
+      "is_featured": false,
+      "difficulty_level": "advanced"
+    },
+    {
+      "title": "Unit Test Template Generator",
+      "content": "Generate [NUMBER] unit tests for the [FUNCTION_NAME] function in [LANGUAGE]. Use [TESTING_FRAMEWORK]. Cover: happy paths, edge cases, error handling, and mock dependencies. Include assertions and expected outputs.",
+      "description": "Create comprehensive unit tests with edge cases and mocking",
+      "tags": ["testing", "unit-tests", "quality-assurance"],
+      "is_featured": false,
+      "difficulty_level": "intermediate"
+    },
+    {
+      "title": "Performance Optimization Analyzer",
+      "content": "Analyze this [CODE_LANGUAGE] code snippet for performance issues: [PASTE_CODE]. Identify: algorithmic inefficiencies, memory leaks, database query problems, caching opportunities, and redundant operations. Suggest specific improvements with complexity analysis.",
+      "description": "Identify performance bottlenecks and suggest optimizations",
+      "tags": ["performance", "optimization", "debugging"],
+      "is_featured": false,
+      "difficulty_level": "advanced"
+    },
+    {
+      "title": "Debugging Assistant",
+      "content": "Help debug this [LANGUAGE] issue: [ERROR_MESSAGE]. Context: [WHAT_YOU_TRIED]. Stack trace: [PASTE_TRACE]. Provide: root cause analysis, step-by-step debugging approach, common pitfalls to check, and solution with code example.",
+      "description": "Get systematic debugging help with root cause analysis",
+      "tags": ["debugging", "troubleshooting", "development"],
+      "is_featured": false,
+      "difficulty_level": "intermediate"
+    },
+    {
+      "title": "Refactoring Guide",
+      "content": "Create a refactoring guide for this [LANGUAGE] code: [PASTE_CODE]. Explain: what needs refactoring, why, step-by-step refactoring plan, potential risks, and testing strategy. Provide before/after code examples.",
+      "description": "Plan safe code refactoring with risk assessment",
+      "tags": ["refactoring", "code-quality", "development"],
+      "is_featured": false,
+      "difficulty_level": "advanced"
+    },
+    {
+      "title": "Documentation Writer",
+      "content": "Write comprehensive documentation for the [MODULE/FUNCTION] in [LANGUAGE]. Include: overview, use cases, parameters/arguments, return values, error handling, examples, and related functions. Use markdown format.",
+      "description": "Generate detailed technical documentation",
+      "tags": ["documentation", "technical-writing", "development"],
+      "is_featured": false,
+      "difficulty_level": "beginner"
+    },
+    {
+      "title": "Dependency Version Analyzer",
+      "content": "Analyze the dependency compatibility for my [FRAMEWORK] project. Current versions: [PASTE_PACKAGE_JSON]. Issues to check: breaking changes, security vulnerabilities, deprecated features, and upgrade paths. Provide migration guide if needed.",
+      "description": "Check dependency versions for compatibility and vulnerabilities",
+      "tags": ["dependencies", "versioning", "security"],
+      "is_featured": false,
+      "difficulty_level": "intermediate"
+    },
+    {
+      "title": "Error Handling Pattern Designer",
+      "content": "Design error handling patterns for a [LANGUAGE] [APPLICATION_TYPE] that handles: [LIST_POTENTIAL_ERRORS]. Include: custom error classes, error codes, logging strategy, user-facing messages, and recovery mechanisms.",
+      "description": "Create robust error handling strategies",
+      "tags": ["error-handling", "architecture", "best-practices"],
+      "is_featured": false,
+      "difficulty_level": "intermediate"
+    },
+    {
+      "title": "Architecture Review Assistant",
+      "content": "Review this [FRAMEWORK] architecture for [APPLICATION_TYPE]: [DESCRIBE_ARCHITECTURE]. Evaluate: scalability, maintainability, security, performance, testing strategy, and deployment. Provide improvement recommendations with reasoning.",
+      "description": "Get expert architecture review and recommendations",
+      "tags": ["architecture", "design-patterns", "advanced"],
+      "is_featured": false,
+      "difficulty_level": "advanced"
+    },
+    {
+      "title": "Git Workflow Explainer",
+      "content": "Explain the [GIT_WORKFLOW] workflow for [TEAM_SIZE] person team with [PROCESS_DESCRIPTION]. Cover: branching strategy, commit conventions, PR process, conflict resolution, and release procedures. Include examples for common scenarios.",
+      "description": "Document git workflows and branching strategies",
+      "tags": ["git", "workflow", "collaboration"],
+      "is_featured": false,
+      "difficulty_level": "beginner"
+    },
+    {
+      "title": "Type System Designer",
+      "content": "Design a type system for [LANGUAGE] [APPLICATION] that needs to handle: [DATA_STRUCTURES]. Create: type definitions, interfaces, enums, and validation schemas. Include usage examples and edge cases.",
+      "description": "Create comprehensive type definitions and schemas",
+      "tags": ["types", "typescript", "schemas"],
+      "is_featured": false,
+      "difficulty_level": "intermediate"
+    },
+    {
+      "title": "Security Best Practices Auditor",
+      "content": "Audit this [LANGUAGE] code for security vulnerabilities: [PASTE_CODE]. Check for: injection attacks, authentication/authorization issues, data exposure, dependency vulnerabilities, cryptography misuse. Provide severity ratings and fixes.",
+      "description": "Identify and fix security vulnerabilities in code",
+      "tags": ["security", "code-audit", "best-practices"],
+      "is_featured": false,
+      "difficulty_level": "advanced"
+    },
+    {
+      "title": "Testing Strategy Planner",
+      "content": "Create a testing strategy for [PROJECT_TYPE] with [FEATURES]. Define: unit test coverage targets, integration test scope, e2e test scenarios, performance benchmarks, and testing pyramid. Include tools and timeline.",
+      "description": "Plan comprehensive testing strategies",
+      "tags": ["testing", "qa", "strategy"],
+      "is_featured": false,
+      "difficulty_level": "intermediate"
+    },
+    {
+      "title": "Deployment Pipeline Designer",
+      "content": "Design a CI/CD pipeline for [LANGUAGE] [PROJECT_TYPE] deploying to [DEPLOYMENT_TARGET]. Include: build steps, testing gates, artifact creation, deployment stages (dev/staging/prod), rollback procedures, and monitoring.",
+      "description": "Create robust deployment pipelines",
+      "tags": ["devops", "ci-cd", "deployment"],
+      "is_featured": false,
+      "difficulty_level": "advanced"
+    },
+    {
+      "title": "Code Style Guide Creator",
+      "content": "Create a code style guide for [LANGUAGE] team with [TEAM_SIZE] developers. Cover: naming conventions, formatting, file organization, import organization, comment style, and error handling. Include examples and enforcement tools.",
+      "description": "Establish consistent code style guidelines",
+      "tags": ["style-guide", "standards", "team"],
+      "is_featured": false,
+      "difficulty_level": "intermediate"
+    },
+    {
+      "title": "Library Integration Guide",
+      "content": "Create an integration guide for [LIBRARY_NAME] in [LANGUAGE] [FRAMEWORK]. Include: installation, basic setup, common patterns, configuration options, best practices, common pitfalls, and troubleshooting. Provide working examples.",
+      "description": "Write library integration guides with examples",
+      "tags": ["libraries", "integration", "tutorial"],
+      "is_featured": false,
+      "difficulty_level": "beginner"
+    },
+    {
+      "title": "Data Structure Selection Helper",
+      "content": "Help select the best data structure for [USE_CASE] in [LANGUAGE]. Evaluate: arrays, linked lists, trees, graphs, hash tables based on: operation complexity, memory usage, access patterns. Provide pros/cons and implementation suggestions.",
+      "description": "Choose optimal data structures for your use case",
+      "tags": ["algorithms", "data-structures", "optimization"],
+      "is_featured": false,
+      "difficulty_level": "intermediate"
+    },
+    {
+      "title": "Logging Strategy Designer",
+      "content": "Design a logging strategy for [APPLICATION_TYPE]. Define: log levels, structured logging format, log aggregation, retention policy, performance impact, and monitoring alerts. Include implementation examples.",
+      "description": "Plan effective logging and monitoring strategies",
+      "tags": ["logging", "monitoring", "operations"],
+      "is_featured": false,
+      "difficulty_level": "intermediate"
+    },
+    {
+      "title": "Code Comment Generator",
+      "content": "Generate clear code comments for this [LANGUAGE] code: [PASTE_CODE]. Create: file-level comments, function/method comments explaining: what it does, parameters, return values, side effects, and usage examples.",
+      "description": "Generate clear and helpful code comments",
+      "tags": ["documentation", "code-quality", "comments"],
+      "is_featured": false,
+      "difficulty_level": "beginner"
+    }
+  ]
+}
